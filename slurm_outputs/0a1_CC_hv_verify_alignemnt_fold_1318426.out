@@ -1,0 +1,68 @@
+=== LOAD FILES ===
+meta file:   /home/smilies/thesis/yrigoyen/gnn-diseases/explain_artifacts_grn_gcn2_finaltest_crossCancer_centrality_hvg_1_5/finaltest_GCN2_GRN_forcepos_crossCancer_CV_hvg_1_5_fold5_meta.json
+labels file: /home/smilies/thesis/yrigoyen/gnn-diseases/data/processed/y_labels_crossCancer_centrality_balanced_1_5.json
+ckpt file:   /home/smilies/thesis/yrigoyen/gnn-diseases/explain_artifacts_grn_gcn2_finaltest_crossCancer_centrality_hvg_1_5/finaltest_GCN2_GRN_forcepos_crossCancer_CV_hvg_1_5_fold5_checkpoint.pt
+
+=== META BASIC INFO ===
+fold_id: 5
+meta checkpoint: explain_artifacts_grn_gcn2_finaltest_crossCancer_centrality_hvg_1_5/finaltest_GCN2_GRN_forcepos_crossCancer_CV_hvg_1_5_fold5_checkpoint.pt
+model_class: GCN2GraphClassifier
+model_kwargs: {'in_channels': 1, 'hidden_channels': 128, 'out_channels': 2, 'dropout': 0.2}
+metrics: {'accuracy': 0.7738095238095238, 'precision': 0.9580838323353293, 'recall': 0.7619047619047619, 'f1': 0.8488063660477454, 'balanced_accuracy': 0.7976190476190477, 'fold_id': 5, 'best_val_bal': 0.7394957983193278, 'best_epoch': 11}
+
+=== CHECKPOINT PATH CONSISTENCY ===
+meta checkpoint basename: finaltest_GCN2_GRN_forcepos_crossCancer_CV_hvg_1_5_fold5_checkpoint.pt
+provided ckpt basename:   finaltest_GCN2_GRN_forcepos_crossCancer_CV_hvg_1_5_fold5_checkpoint.pt
+basename match: True
+
+=== TRAIN/TEST COUNTS FROM META ===
+n_train_files: 1010
+n_test_files:  252
+n_train_ids_from_files: 1010
+n_test_ids_from_files:  252
+n_train_sample_ids: 1010
+n_test_sample_ids:  252
+
+=== TRAIN IDS CONSISTENCY ===
+match: True
+only_in_train_files_ids: 0
+only_in_train_sample_ids: 0
+
+=== TEST IDS CONSISTENCY ===
+match: True
+only_in_test_files_ids: 0
+only_in_test_sample_ids: 0
+
+=== TRAIN/TEST SET SANITY CHECKS ===
+train unique: 1010
+test unique:  252
+overlap train/test: 0
+
+=== GLOBAL LABEL DISTRIBUTION ===
+labels_json counts:
+  class 0: 212
+  class 1: 1050
+
+=== LABEL DISTRIBUTION ON TRAIN/TEST SPLITS ===
+train label counts:
+  class 0: 170
+  class 1: 840
+test label counts:
+  class 0: 42
+  class 1: 210
+
+missing train ids in labels: 0
+missing test ids in labels: 0
+
+=== CHECKPOINT INSPECTION ===
+checkpoint top-level keys: ['model_state_dict', 'model_class', 'model_kwargs', 'fold_id', 'metrics', 'train_idx', 'test_idx']
+model_state_dict: dict keys=['lin_in.weight', 'lin_in.bias', 'conv1.weight1', 'conv2.weight1', 'lin_out.weight', 'lin_out.bias']
+fold_id: 5
+metrics: dict keys=['accuracy', 'precision', 'recall', 'f1', 'balanced_accuracy', 'fold_id', 'best_val_bal', 'best_epoch']
+
+=== QUICK INTERPRETATION ===
+- If test label counts look reasonable and match the fold size, the meta/labels link is probably fine.
+- If many test ids are missing in labels, your labels_json is not aligned with the fold.
+- If overlap train/test > 0, the split metadata is inconsistent.
+- If checkpoint basename does not match meta checkpoint basename, you may be explaining the wrong .pt.
+- If all of the above looks correct, the next step is to run inference ONLY on test_ids and print the confusion matrix.

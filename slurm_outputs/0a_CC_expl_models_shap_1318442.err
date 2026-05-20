@@ -1,0 +1,4 @@
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+slurmstepd: error: *** JOB 1318442 ON compute-5-14 CANCELLED AT 2026-03-15T23:22:53 ***

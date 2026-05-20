@@ -1,0 +1,18 @@
+START withgex Sun Feb  1 07:59:12 PM UTC 2026
+tot genes in expression df loaded: 4797
+tot labels loaded: 2374
+tot files loaded: 2516
+files with labels: 2373
+Running on device: cuda
+Data(x=[7878, 1], edge_index=[2, 3746977], edge_attr=[3746977, 1], edge_weight=[3746977], num_nodes=7878, is_directed=True, y=[1], case_id='75ea7389-ff26-4f45-9454-00a739292f27')
+Shape first_data.x: torch.Size([7878, 1])
+⚠️ START DEBUG
+Len dataset: 2373
+Len labels: 2373
+GCN PARAMETERS: in_channels - hid_dim: 1 - 64
+END DEBUG ⚠️
+
+[FOLD 1]
+  Train distribution: {0: 254, 1: 232, 2: 1096}  (tot=1582)
+  Test  distribution: {0: 126, 1: 116, 2: 549}  (tot=791)
+-------------------------------------------------------------

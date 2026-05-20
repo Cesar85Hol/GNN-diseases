@@ -1,0 +1,930 @@
+START withgex Fri Jan 23 12:15:30 AM UTC 2026
+tot genes in expression df loaded: 4797
+tot labels loaded: 2374
+tot files loaded: 2516
+files with labels: 2373
+Running on device: cuda
+Data(x=[7878, 1], edge_index=[2, 3746977], edge_attr=[3746977, 1], edge_weight=[3746977], num_nodes=7878, is_directed=True, y=[1], case_id='75ea7389-ff26-4f45-9454-00a739292f27')
+Shape first_data.x: torch.Size([7878, 1])
+⚠️ START DEBUG
+Len dataset: 2373
+Len labels: 2373
+GCN PARAMETERS: in_channels - hid_dim: 1 - 64
+END DEBUG ⚠️
+
+[FOLD 1]
+  Train distribution: {0: 254, 1: 232, 2: 1096}  (tot=1582)
+  Test  distribution: {0: 126, 1: 116, 2: 549}  (tot=791)
+-------------------------------------------------------------
+[Fold 1] Epoch 1 mini-val balanced acc: 0.333
+  loss: 1.0940
+  confusion matrix:
+[[  0   0 126]
+ [  0   0 116]
+ [  0   0 549]]
+[Fold 1] Epoch 2 mini-val balanced acc: 0.333
+  loss: 1.0931
+  confusion matrix:
+[[  0   0 126]
+ [  0   0 116]
+ [  0   0 549]]
+[Fold 1] Epoch 3 mini-val balanced acc: 0.333
+  loss: 1.0906
+  confusion matrix:
+[[  0   0 126]
+ [  0   0 116]
+ [  0   0 549]]
+[Fold 1] Epoch 4 mini-val balanced acc: 0.333
+  loss: 1.0882
+  confusion matrix:
+[[  0   0 126]
+ [  0   0 116]
+ [  0   0 549]]
+[Fold 1] Epoch 5 mini-val balanced acc: 0.333
+  loss: 1.0902
+  confusion matrix:
+[[  0   0 126]
+ [  0   0 116]
+ [  0   0 549]]
+[Fold 1] Epoch 6 mini-val balanced acc: 0.333
+  loss: 1.0843
+  confusion matrix:
+[[  0   0 126]
+ [  0   0 116]
+ [  0   0 549]]
+[Fold 1] Epoch 7 mini-val balanced acc: 0.333
+  loss: 1.0833
+  confusion matrix:
+[[  0   0 126]
+ [  0   0 116]
+ [  0   0 549]]
+[Fold 1] Epoch 8 mini-val balanced acc: 0.333
+  loss: 1.0845
+  confusion matrix:
+[[  0   0 126]
+ [  0   0 116]
+ [  0   0 549]]
+[Fold 1] Epoch 9 mini-val balanced acc: 0.333
+  loss: 1.0848
+  confusion matrix:
+[[  0   0 126]
+ [  0   0 116]
+ [  0   0 549]]
+[Fold 1] Epoch 10 mini-val balanced acc: 0.333
+  loss: 1.0767
+  confusion matrix:
+[[  0   0 126]
+ [  0   0 116]
+ [  0   0 549]]
+[Fold 1] Epoch 11 mini-val balanced acc: 0.332
+  loss: 1.0786
+  confusion matrix:
+[[  0   0 126]
+ [  0   0 116]
+ [  2   0 547]]
+[Fold 1] Epoch 12 mini-val balanced acc: 0.330
+  loss: 1.0682
+  confusion matrix:
+[[  0   0 126]
+ [  2   0 114]
+ [  5   0 544]]
+[Fold 1] Epoch 13 mini-val balanced acc: 0.414
+  loss: 1.0730
+  confusion matrix:
+[[  5   4 117]
+ [  4  49  63]
+ [ 26  95 428]]
+[Fold 1] Epoch 14 mini-val balanced acc: 0.335
+  loss: 1.0684
+  confusion matrix:
+[[  9   0 117]
+ [  5   0 111]
+ [ 36   0 513]]
+[Fold 1] Epoch 15 mini-val balanced acc: 0.329
+  loss: 1.0688
+  confusion matrix:
+[[  1   0 125]
+ [  3   0 113]
+ [ 12   0 537]]
+[Fold 1] Epoch 16 mini-val balanced acc: 0.332
+  loss: 1.0551
+  confusion matrix:
+[[  0   0 126]
+ [  1   0 115]
+ [  2   0 547]]
+[Fold 1] Epoch 17 mini-val balanced acc: 0.422
+  loss: 1.0548
+  confusion matrix:
+[[  0   4 122]
+ [  0  55  61]
+ [  2 112 435]]
+[Fold 1] Epoch 18 mini-val balanced acc: 0.418
+  loss: 1.0510
+  confusion matrix:
+[[  0  31  95]
+ [  0 104  12]
+ [  2 350 197]]
+[Fold 1] Epoch 19 mini-val balanced acc: 0.394
+  loss: 1.0557
+  confusion matrix:
+[[ 40   0  86]
+ [  6   0 110]
+ [ 75   0 474]]
+[Fold 1] Epoch 20 mini-val balanced acc: 0.348
+  loss: 1.0483
+  confusion matrix:
+[[  0   0 126]
+ [  2  11 103]
+ [  6  22 521]]
+[Fold 1] Epoch 21 mini-val balanced acc: 0.334
+  loss: 1.0478
+  confusion matrix:
+[[  8   0 118]
+ [  4   0 112]
+ [ 31   2 516]]
+[Fold 1] Epoch 22 mini-val balanced acc: 0.474
+  loss: 1.0341
+  confusion matrix:
+[[ 89   0  37]
+ [ 10   6 100]
+ [171  13 365]]
+[Fold 1] Epoch 23 mini-val balanced acc: 0.338
+  loss: 1.0275
+  confusion matrix:
+[[  2   0 124]
+ [  3   6 107]
+ [ 16  13 520]]
+[Fold 1] Epoch 24 mini-val balanced acc: 0.420
+  loss: 1.0248
+  confusion matrix:
+[[  1   4 121]
+ [  3  55  58]
+ [ 12 110 427]]
+[Fold 1] Epoch 25 mini-val balanced acc: 0.440
+  loss: 1.0201
+  confusion matrix:
+[[ 14  16  96]
+ [  5  82  29]
+ [ 44 229 276]]
+[Fold 1] Epoch 26 mini-val balanced acc: 0.474
+  loss: 1.0197
+  confusion matrix:
+[[ 83   0  43]
+ [  8   6 102]
+ [146  13 390]]
+[Fold 1] Epoch 27 mini-val balanced acc: 0.471
+  loss: 1.0072
+  confusion matrix:
+[[ 88   0  38]
+ [  9   3 104]
+ [163   8 378]]
+[Fold 1] Epoch 28 mini-val balanced acc: 0.508
+  loss: 1.0102
+  confusion matrix:
+[[ 99   1  26]
+ [ 20  29  67]
+ [231  50 268]]
+[Fold 1] Epoch 29 mini-val balanced acc: 0.479
+  loss: 1.0049
+  confusion matrix:
+[[ 81   0  45]
+ [  8   6 102]
+ [129  13 407]]
+[Fold 1] Epoch 30 mini-val balanced acc: 0.475
+  loss: 0.9927
+  confusion matrix:
+[[ 98   0  28]
+ [ 15   9  92]
+ [220  16 313]]
+[Fold 1] Epoch 31 mini-val balanced acc: 0.460
+  loss: 0.9979
+  confusion matrix:
+[[ 52   1  73]
+ [  8  25  83]
+ [ 89  47 413]]
+[Fold 1] Epoch 32 mini-val balanced acc: 0.439
+  loss: 1.0008
+  confusion matrix:
+[[ 49   1  76]
+ [  7  16  93]
+ [ 81  35 433]]
+[Fold 1] Epoch 33 mini-val balanced acc: 0.466
+  loss: 0.9860
+  confusion matrix:
+[[105   0  21]
+ [ 27   9  80]
+ [265  16 268]]
+[Fold 1] Epoch 34 mini-val balanced acc: 0.383
+  loss: 0.9763
+  confusion matrix:
+[[ 21   1 104]
+ [  5  17  94]
+ [ 52  38 459]]
+[Fold 1] Epoch 35 mini-val balanced acc: 0.474
+  loss: 0.9790
+  confusion matrix:
+[[103   0  23]
+ [ 22   8  86]
+ [240  15 294]]
+[Fold 1] Epoch 36 mini-val balanced acc: 0.487
+  loss: 0.9837
+  confusion matrix:
+[[ 52   1  73]
+ [  8  38  70]
+ [ 87  66 396]]
+[Fold 1] Epoch 37 mini-val balanced acc: 0.492
+  loss: 0.9750
+  confusion matrix:
+[[114   1  11]
+ [ 43  38  35]
+ [350  66 133]]
+[Fold 1] Epoch 38 mini-val balanced acc: 0.544
+  loss: 0.9816
+  confusion matrix:
+[[103   3  20]
+ [ 22  46  48]
+ [239  81 229]]
+[Fold 1] Epoch 39 mini-val balanced acc: 0.464
+  loss: 0.9733
+  confusion matrix:
+[[111   1  14]
+ [ 34  21  61]
+ [324  43 182]]
+[Fold 1] Epoch 40 mini-val balanced acc: 0.486
+  loss: 0.9705
+  confusion matrix:
+[[103   1  22]
+ [ 22  16  78]
+ [239  34 276]]
+[Fold 1] Epoch 41 mini-val balanced acc: 0.450
+  loss: 0.9669
+  confusion matrix:
+[[ 63   0  63]
+ [  8   9  99]
+ [106  19 424]]
+[Fold 1] Epoch 42 mini-val balanced acc: 0.443
+  loss: 0.9622
+  confusion matrix:
+[[ 58   0  68]
+ [  8   9  99]
+ [100  15 434]]
+[Fold 1] Epoch 43 mini-val balanced acc: 0.495
+  loss: 0.9649
+  confusion matrix:
+[[114   1  11]
+ [ 37  34  45]
+ [332  60 157]]
+[Fold 1] Epoch 44 mini-val balanced acc: 0.541
+  loss: 0.9678
+  confusion matrix:
+[[ 83   3  40]
+ [  8  46  62]
+ [154  83 312]]
+[Fold 1] Epoch 45 mini-val balanced acc: 0.487
+  loss: 0.9570
+  confusion matrix:
+[[ 83   0  43]
+ [  8  14  94]
+ [146  29 374]]
+[Fold 1] Epoch 46 mini-val balanced acc: 0.549
+  loss: 0.9561
+  confusion matrix:
+[[ 89   3  34]
+ [ 10  46  60]
+ [170  81 298]]
+[Fold 1] Epoch 47 mini-val balanced acc: 0.544
+  loss: 0.9433
+  confusion matrix:
+[[ 89   3  34]
+ [ 10  46  60]
+ [173  86 290]]
+[Fold 1] Epoch 48 mini-val balanced acc: 0.518
+  loss: 0.9560
+  confusion matrix:
+[[ 53   5  68]
+ [  7  63  46]
+ [ 89 136 324]]
+[Fold 1] Epoch 49 mini-val balanced acc: 0.479
+  loss: 0.9488
+  confusion matrix:
+[[ 83   0  43]
+ [  9  13  94]
+ [159  25 365]]
+[Fold 1] Epoch 50 mini-val balanced acc: 0.442
+  loss: 0.9407
+  confusion matrix:
+[[ 53   0  73]
+ [  7  13  96]
+ [ 89  24 436]]
+[Fold 1/3] accuracy=0.547, precision=0.482, recall=0.549, f1=0.486, balanced accuracy=0.549 | time=8:07:00
+
+[FOLD 2]
+  Train distribution: {0: 253, 1: 232, 2: 1097}  (tot=1582)
+  Test  distribution: {0: 127, 1: 116, 2: 548}  (tot=791)
+-------------------------------------------------------------
+[Fold 2] Epoch 1 mini-val balanced acc: 0.333
+  loss: 1.0921
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 2] Epoch 2 mini-val balanced acc: 0.333
+  loss: 1.0864
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 2] Epoch 3 mini-val balanced acc: 0.333
+  loss: 1.0863
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 2] Epoch 4 mini-val balanced acc: 0.333
+  loss: 1.0866
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 2] Epoch 5 mini-val balanced acc: 0.333
+  loss: 1.0856
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 2] Epoch 6 mini-val balanced acc: 0.333
+  loss: 1.0792
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 2] Epoch 7 mini-val balanced acc: 0.333
+  loss: 1.0818
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 2] Epoch 8 mini-val balanced acc: 0.404
+  loss: 1.0827
+  confusion matrix:
+[[  0   5 122]
+ [  0  61  55]
+ [  0 172 376]]
+[Fold 2] Epoch 9 mini-val balanced acc: 0.333
+  loss: 1.0774
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 2] Epoch 10 mini-val balanced acc: 0.333
+  loss: 1.0693
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   1 547]]
+[Fold 2] Epoch 11 mini-val balanced acc: 0.332
+  loss: 1.0737
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  1   1 546]]
+[Fold 2] Epoch 12 mini-val balanced acc: 0.330
+  loss: 1.0612
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   5 543]]
+[Fold 2] Epoch 13 mini-val balanced acc: 0.445
+  loss: 1.0637
+  confusion matrix:
+[[ 62   0  65]
+ [  6   0 110]
+ [ 78   6 464]]
+[Fold 2] Epoch 14 mini-val balanced acc: 0.330
+  loss: 1.0578
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   5 543]]
+[Fold 2] Epoch 15 mini-val balanced acc: 0.354
+  loss: 1.0540
+  confusion matrix:
+[[  0   1 126]
+ [  0  19  97]
+ [  1  55 492]]
+[Fold 2] Epoch 16 mini-val balanced acc: 0.499
+  loss: 1.0433
+  confusion matrix:
+[[ 97   0  30]
+ [ 13   0 103]
+ [143   3 402]]
+[Fold 2] Epoch 17 mini-val balanced acc: 0.340
+  loss: 1.0406
+  confusion matrix:
+[[  7   0 120]
+ [  1   0 115]
+ [ 19   1 528]]
+[Fold 2] Epoch 18 mini-val balanced acc: 0.424
+  loss: 1.0413
+  confusion matrix:
+[[ 36   2  89]
+ [  2  24  90]
+ [ 55  65 428]]
+[Fold 2] Epoch 19 mini-val balanced acc: 0.397
+  loss: 1.0351
+  confusion matrix:
+[[  3   5 119]
+ [  0  61  55]
+ [ 15 181 352]]
+[Fold 2] Epoch 20 mini-val balanced acc: 0.393
+  loss: 1.0333
+  confusion matrix:
+[[  0  15 112]
+ [  0  85  31]
+ [  1 303 244]]
+[Fold 2] Epoch 21 mini-val balanced acc: 0.356
+  loss: 1.0260
+  confusion matrix:
+[[  5   2 120]
+ [  1  20  95]
+ [ 18  61 469]]
+[Fold 2] Epoch 22 mini-val balanced acc: 0.484
+  loss: 1.0242
+  confusion matrix:
+[[ 53   4  70]
+ [  4  42  70]
+ [ 65 114 369]]
+[Fold 2] Epoch 23 mini-val balanced acc: 0.511
+  loss: 1.0214
+  confusion matrix:
+[[109   1  17]
+ [ 25  14  77]
+ [212  32 304]]
+[Fold 2] Epoch 24 mini-val balanced acc: 0.358
+  loss: 1.0089
+  confusion matrix:
+[[  1   2 124]
+ [  0  24  92]
+ [  8  69 471]]
+[Fold 2] Epoch 25 mini-val balanced acc: 0.404
+  loss: 1.0094
+  confusion matrix:
+[[  2  12 113]
+ [  0  77  39]
+ [ 12 245 291]]
+[Fold 2] Epoch 26 mini-val balanced acc: 0.502
+  loss: 1.0060
+  confusion matrix:
+[[112   1  14]
+ [ 31  11  74]
+ [233  25 290]]
+[Fold 2] Epoch 27 mini-val balanced acc: 0.402
+  loss: 1.0090
+  confusion matrix:
+[[ 31   1  95]
+ [  1  14 101]
+ [ 52  35 461]]
+[Fold 2] Epoch 28 mini-val balanced acc: 0.496
+  loss: 1.0027
+  confusion matrix:
+[[ 76   1  50]
+ [  7  14  95]
+ [ 93  33 422]]
+[Fold 2] Epoch 29 mini-val balanced acc: 0.362
+  loss: 1.0018
+  confusion matrix:
+[[  4   2 121]
+ [  1  24  91]
+ [ 17  66 465]]
+[Fold 2] Epoch 30 mini-val balanced acc: 0.393
+  loss: 0.9965
+  confusion matrix:
+[[ 19   2 106]
+ [  1  24  91]
+ [ 35  63 450]]
+[Fold 2] Epoch 31 mini-val balanced acc: 0.492
+  loss: 0.9928
+  confusion matrix:
+[[ 90   0  37]
+ [ 11   1 104]
+ [126   7 415]]
+[Fold 2] Epoch 32 mini-val balanced acc: 0.379
+  loss: 0.9987
+  confusion matrix:
+[[ 19   1 107]
+ [  1  20  95]
+ [ 41  60 447]]
+[Fold 2] Epoch 33 mini-val balanced acc: 0.546
+  loss: 0.9936
+  confusion matrix:
+[[109   4  14]
+ [ 22  42  52]
+ [200 119 229]]
+[Fold 2] Epoch 34 mini-val balanced acc: 0.382
+  loss: 0.9802
+  confusion matrix:
+[[  7   3 117]
+ [  1  35  80]
+ [ 20  95 433]]
+[Fold 2] Epoch 35 mini-val balanced acc: 0.518
+  loss: 0.9837
+  confusion matrix:
+[[105   0  22]
+ [ 14   6  96]
+ [165  13 370]]
+[Fold 2] Epoch 36 mini-val balanced acc: 0.504
+  loss: 0.9900
+  confusion matrix:
+[[ 83   1  43]
+ [  8  15  93]
+ [111  38 399]]
+[Fold 2] Epoch 37 mini-val balanced acc: 0.554
+  loss: 0.9871
+  confusion matrix:
+[[105   3  19]
+ [ 14  40  62]
+ [171 108 269]]
+[Fold 2] Epoch 38 mini-val balanced acc: 0.489
+  loss: 0.9822
+  confusion matrix:
+[[ 75   1  51]
+ [  6  10 100]
+ [ 91  24 433]]
+[Fold 2] Epoch 39 mini-val balanced acc: 0.528
+  loss: 0.9888
+  confusion matrix:
+[[ 93   2  32]
+ [ 10  24  82]
+ [131  63 354]]
+[Fold 2] Epoch 40 mini-val balanced acc: 0.445
+  loss: 0.9919
+  confusion matrix:
+[[ 34   3  90]
+ [  1  41  74]
+ [ 49 108 391]]
+[Fold 2] Epoch 41 mini-val balanced acc: 0.513
+  loss: 0.9872
+  confusion matrix:
+[[ 62   5  60]
+ [  5  56  55]
+ [ 76 160 312]]
+[Fold 2] Epoch 42 mini-val balanced acc: 0.361
+  loss: 0.9752
+  confusion matrix:
+[[  7   1 119]
+ [  1  14 101]
+ [ 20  31 497]]
+[Fold 2] Epoch 43 mini-val balanced acc: 0.546
+  loss: 0.9793
+  confusion matrix:
+[[ 80   5  42]
+ [  8  59  49]
+ [105 170 273]]
+[Fold 2] Epoch 44 mini-val balanced acc: 0.501
+  loss: 0.9734
+  confusion matrix:
+[[ 58   5  64]
+ [  5  52  59]
+ [ 69 152 327]]
+[Fold 2] Epoch 45 mini-val balanced acc: 0.491
+  loss: 0.9758
+  confusion matrix:
+[[114   2  11]
+ [ 35  20  61]
+ [271  57 220]]
+[Fold 2] Epoch 46 mini-val balanced acc: 0.520
+  loss: 0.9734
+  confusion matrix:
+[[ 81   2  44]
+ [  8  29  79]
+ [110  69 369]]
+[Fold 2] Epoch 47 mini-val balanced acc: 0.407
+  loss: 0.9652
+  confusion matrix:
+[[  6   5 116]
+ [  0  61  55]
+ [ 20 173 355]]
+[Fold 2] Epoch 48 mini-val balanced acc: 0.496
+  loss: 0.9739
+  confusion matrix:
+[[113   1  13]
+ [ 32  17  67]
+ [253  47 248]]
+[Fold 2] Epoch 49 mini-val balanced acc: 0.469
+  loss: 0.9762
+  confusion matrix:
+[[ 58   2  67]
+ [  4  21  91]
+ [ 67  59 422]]
+[Fold 2/3] accuracy=0.523, precision=0.465, recall=0.554, f1=0.467, balanced accuracy=0.554 | time=8:04:05
+
+[FOLD 3]
+  Train distribution: {0: 253, 1: 232, 2: 1097}  (tot=1582)
+  Test  distribution: {0: 127, 1: 116, 2: 548}  (tot=791)
+-------------------------------------------------------------
+[Fold 3] Epoch 1 mini-val balanced acc: 0.333
+  loss: 1.0891
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 3] Epoch 2 mini-val balanced acc: 0.333
+  loss: 1.0947
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 3] Epoch 3 mini-val balanced acc: 0.333
+  loss: 1.0904
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 3] Epoch 4 mini-val balanced acc: 0.333
+  loss: 1.0921
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 3] Epoch 5 mini-val balanced acc: 0.333
+  loss: 1.0876
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 3] Epoch 6 mini-val balanced acc: 0.333
+  loss: 1.0838
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 3] Epoch 7 mini-val balanced acc: 0.333
+  loss: 1.0824
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 3] Epoch 8 mini-val balanced acc: 0.480
+  loss: 1.0854
+  confusion matrix:
+[[101   0  26]
+ [ 11   0 105]
+ [194   0 354]]
+[Fold 3] Epoch 9 mini-val balanced acc: 0.477
+  loss: 1.0788
+  confusion matrix:
+[[ 81   0  46]
+ [  5   0 111]
+ [114   0 434]]
+[Fold 3] Epoch 10 mini-val balanced acc: 0.333
+  loss: 1.0776
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 3] Epoch 11 mini-val balanced acc: 0.448
+  loss: 1.0762
+  confusion matrix:
+[[115   0  12]
+ [ 27   0  89]
+ [308   0 240]]
+[Fold 3] Epoch 12 mini-val balanced acc: 0.333
+  loss: 1.0715
+  confusion matrix:
+[[  0   0 127]
+ [  0   0 116]
+ [  0   0 548]]
+[Fold 3] Epoch 13 mini-val balanced acc: 0.334
+  loss: 1.0681
+  confusion matrix:
+[[  1   0 126]
+ [  1   0 115]
+ [  4   0 544]]
+[Fold 3] Epoch 14 mini-val balanced acc: 0.413
+  loss: 1.0584
+  confusion matrix:
+[[121   0   6]
+ [ 40   0  76]
+ [391   0 157]]
+[Fold 3] Epoch 15 mini-val balanced acc: 0.335
+  loss: 1.0606
+  confusion matrix:
+[[  1   0 126]
+ [  1   0 115]
+ [  2   0 546]]
+[Fold 3] Epoch 16 mini-val balanced acc: 0.493
+  loss: 1.0617
+  confusion matrix:
+[[ 89   0  38]
+ [  7   0 109]
+ [122   0 426]]
+[Fold 3] Epoch 17 mini-val balanced acc: 0.372
+  loss: 1.0543
+  confusion matrix:
+[[124   0   3]
+ [ 65   0  51]
+ [472   0  76]]
+[Fold 3] Epoch 18 mini-val balanced acc: 0.332
+  loss: 1.0596
+  confusion matrix:
+[[  2   0 125]
+ [  1   0 115]
+ [  9   2 537]]
+[Fold 3] Epoch 19 mini-val balanced acc: 0.427
+  loss: 1.0547
+  confusion matrix:
+[[ 57   0  70]
+ [  4   0 112]
+ [ 91   1 456]]
+[Fold 3] Epoch 20 mini-val balanced acc: 0.414
+  loss: 1.0440
+  confusion matrix:
+[[121   0   6]
+ [ 39   0  77]
+ [387   2 159]]
+[Fold 3] Epoch 21 mini-val balanced acc: 0.434
+  loss: 1.0422
+  confusion matrix:
+[[ 61   0  66]
+ [  4   0 112]
+ [ 97   0 451]]
+[Fold 3] Epoch 22 mini-val balanced acc: 0.343
+  loss: 1.0500
+  confusion matrix:
+[[ 10   0 117]
+ [  1   0 115]
+ [ 27   0 521]]
+[Fold 3] Epoch 23 mini-val balanced acc: 0.523
+  loss: 1.0337
+  confusion matrix:
+[[101   1  25]
+ [ 11  18  87]
+ [182  27 339]]
+[Fold 3] Epoch 24 mini-val balanced acc: 0.558
+  loss: 1.0247
+  confusion matrix:
+[[101   2  24]
+ [ 11  33  72]
+ [177  45 326]]
+[Fold 3] Epoch 25 mini-val balanced acc: 0.535
+  loss: 1.0289
+  confusion matrix:
+[[ 74   3  50]
+ [  4  37  75]
+ [104  58 386]]
+[Fold 3] Epoch 26 mini-val balanced acc: 0.343
+  loss: 1.0211
+  confusion matrix:
+[[ 10   0 117]
+ [  1   1 114]
+ [ 27   5 516]]
+[Fold 3] Epoch 27 mini-val balanced acc: 0.546
+  loss: 1.0126
+  confusion matrix:
+[[ 96   2  29]
+ [ 10  26  80]
+ [146  42 360]]
+[Fold 3] Epoch 28 mini-val balanced acc: 0.469
+  loss: 1.0157
+  confusion matrix:
+[[107   0  20]
+ [ 15   9  92]
+ [263  19 266]]
+[Fold 3] Epoch 29 mini-val balanced acc: 0.407
+  loss: 1.0185
+  confusion matrix:
+[[  6   3 118]
+ [  1  36  79]
+ [ 17  58 473]]
+[Fold 3] Epoch 30 mini-val balanced acc: 0.419
+  loss: 1.0187
+  confusion matrix:
+[[ 27   1  99]
+ [  2  23  91]
+ [ 49  35 464]]
+[Fold 3] Epoch 31 mini-val balanced acc: 0.511
+  loss: 1.0136
+  confusion matrix:
+[[ 82   0  45]
+ [  5  16  95]
+ [112  26 410]]
+[Fold 3] Epoch 32 mini-val balanced acc: 0.457
+  loss: 1.0085
+  confusion matrix:
+[[  8  17 102]
+ [  1  95  20]
+ [ 26 254 268]]
+[Fold 3] Epoch 33 mini-val balanced acc: 0.409
+  loss: 1.0060
+  confusion matrix:
+[[ 43   0  84]
+ [  2   5 109]
+ [ 74  11 463]]
+[Fold 3] Epoch 34 mini-val balanced acc: 0.607
+  loss: 1.0151
+  confusion matrix:
+[[ 88   5  34]
+ [  5  57  54]
+ [119  80 349]]
+[Fold 3] Epoch 35 mini-val balanced acc: 0.435
+  loss: 1.0070
+  confusion matrix:
+[[  8   3 116]
+ [  1  48  67]
+ [ 26  68 454]]
+[Fold 3] Epoch 36 mini-val balanced acc: 0.473
+  loss: 1.0060
+  confusion matrix:
+[[104   0  23]
+ [ 14   7  95]
+ [242  11 295]]
+[Fold 3] Epoch 37 mini-val balanced acc: 0.558
+  loss: 1.0090
+  confusion matrix:
+[[101   3  23]
+ [ 10  34  72]
+ [175  52 321]]
+[Fold 3] Epoch 38 mini-val balanced acc: 0.472
+  loss: 1.0013
+  confusion matrix:
+[[  6   5 116]
+ [  1  74  41]
+ [ 23 125 400]]
+[Fold 3] Epoch 39 mini-val balanced acc: 0.468
+  loss: 0.9941
+  confusion matrix:
+[[ 44   2  81]
+ [  2  32  82]
+ [ 76  43 429]]
+[Fold 3] Epoch 40 mini-val balanced acc: 0.539
+  loss: 0.9979
+  confusion matrix:
+[[101   1  25]
+ [ 10  25  81]
+ [176  39 333]]
+[Fold 3] Epoch 41 mini-val balanced acc: 0.522
+  loss: 0.9967
+  confusion matrix:
+[[ 91   0  36]
+ [  6  15  95]
+ [127  26 395]]
+[Fold 3] Epoch 42 mini-val balanced acc: 0.542
+  loss: 0.9920
+  confusion matrix:
+[[ 93   1  33]
+ [  8  25  83]
+ [141  36 371]]
+[Fold 3] Epoch 43 mini-val balanced acc: 0.582
+  loss: 0.9958
+  confusion matrix:
+[[101   3  23]
+ [ 10  45  61]
+ [176  64 308]]
+[Fold 3] Epoch 44 mini-val balanced acc: 0.580
+  loss: 0.9982
+  confusion matrix:
+[[ 68   5  54]
+ [  4  63  49]
+ [ 99  86 363]]
+[Fold 3] Epoch 45 mini-val balanced acc: 0.503
+  loss: 0.9885
+  confusion matrix:
+[[104   1  22]
+ [ 13  21  82]
+ [239  30 279]]
+[Fold 3] Epoch 46 mini-val balanced acc: 0.560
+  loss: 0.9981
+  confusion matrix:
+[[ 96   3  28]
+ [  8  32  76]
+ [148  44 356]]
+[Fold 3/3] accuracy=0.625, precision=0.538, recall=0.607, f1=0.557, balanced accuracy=0.607 | time=7:32:14
+————————————————————————————————————————————————————————————————————————
+Average over folds: accuracy=0.565, precision=0.495, recall=0.570, f1=0.503, balanced accuracy=0.570
+Total time: 23:43:20
+Saved training log to: log_SAGE_know-like_test4_multiclass.txt
+{'accuracy': 0.5651074589127687, 'precision': 0.49506401144685447, 'recall': 0.5699261325409403, 'f1': 0.5033312308644803, 'balanced accuracy': 0.5699261325409403}
+END withgex Fri Jan 23 12:15:30 AM UTC 2026
+START balanced Fri Jan 23 12:15:30 AM UTC 2026
+tot labels loaded: 2374
+tot files loaded: 2516
+files with labels: 2373
+Running on device: cuda
+Data(x=[7878, 2], edge_index=[2, 3746977], edge_attr=[3746977, 1], edge_weight=[3746977], num_nodes=7878, is_directed=True, y=[1], case_id='75ea7389-ff26-4f45-9454-00a739292f27')
+Shape first_data.x: torch.Size([7878, 2])
+⚠️ START DEBUG
+Len dataset: 2373
+Len labels: 2373
+GCN PARAMETERS: in_channels - hid_dim: 2 - 64
+END DEBUG ⚠️
+
+[FOLD 1]
+  Train distribution: {0: 254, 1: 232, 2: 1096}  (tot=1582)
+  Test  distribution: {0: 126, 1: 116, 2: 549}  (tot=791)
+-------------------------------------------------------------
+[Fold 1] Epoch 1 mini-val balanced acc: 0.377
+  loss: 4.4593
+  confusion matrix:
+[[  0   5 121]
+ [  0  29  87]
+ [  0  66 483]]

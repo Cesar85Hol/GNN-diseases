@@ -1,0 +1,25 @@
+# gitignore file for a project. Avoid to upload raw data files
+
+# Ignore Python cache files
+__pycache__/
+*.py[cod]
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+# Ignore virtual environment directories
+venv/
+# Ignore files
+*.pkl
+*.DS_Store
+*.npy
+data/**/*.tsv
+data/**/*.csv
+data/**/*/*.parquet
+data/**/*/*.npz
+data/**/*/*.gz
+results/**/*.csv
+results/**/*.txt
+results/**/*.tsv
+results/**/*.pt
+results/**/*.pkl
+notebooks/**/*.npy
+*.sif

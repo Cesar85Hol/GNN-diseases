@@ -1,0 +1,20 @@
+tot labels loaded: 2374
+tot files loaded: 2516
+files with labels: 2373
+Detected n_classes: 3  unique: [0, 1, 2]
+old n classes  2374
+[Epoch 001] loss=11900.2631 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 002] loss=189.0713 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 003] loss=53.2913 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 004] loss=128.9924 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 005] loss=99.0913 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 006] loss=39.7107 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 007] loss=13.7093 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 008] loss=67.6569 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 009] loss=137.0881 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+Early stopping at epoch 9 (best epoch 1, best val_bal=0.3333)
+
+Saved logs:
+- CSV:  logs_quick_GIN_seq-like_test2/gin_seed42.csv
+- JSON: logs_quick_GIN_seq-like_test2/gin_seed42.json
+- CKPT: logs_quick_GIN_seq-like_test2/gin_seed42.pt

@@ -1,0 +1,15 @@
+[load] GEX: data/processed/gex_matrix_crossCancer_centrality.tsv
+tot labels loaded: 2314
+tot files loaded: 2314
+files with labels: 2314
+files kept for split='test': 463
+unique samples total: 463
+duplicates encountered: 0
+label counts from labels_json: Counter({1: 420, 0: 43})
+KEPT d504a28c-f8e7-4c5e-b01a-23b4cdd1dd8a y= 1 pred= 1 target= 1 p= 0.5411967039108276
+[shap_like] START attr for sid=d504a28c-f8e7-4c5e-b01a-23b4cdd1dd8a y=1 x.shape=(1, 7877)
+[shap_like] END attr for sid=d504a28c-f8e7-4c5e-b01a-23b4cdd1dd8a took 37764.17s
+attr.shape: (1, 7877)
+attr min/max: -0.00015304889529943466 0.00013782642781734467
+KEPT aa3d8e3d-68cb-47dc-80c0-d50917cb4878 y= 1 pred= 1 target= 1 p= 0.5283119678497314
+[shap_like] START attr for sid=aa3d8e3d-68cb-47dc-80c0-d50917cb4878 y=1 x.shape=(1, 7877)

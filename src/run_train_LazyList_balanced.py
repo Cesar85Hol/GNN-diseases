@@ -1,0 +1,135 @@
+from pathlib import Path
+import json
+from graph_csv_lazy_list import LazyGraphList
+from utils import create_Graph_from_Panda
+from train_graph_classification_server import crossval_graph_cls_progress,crossval_graph_cls_progress_old1
+import torch
+import numpy as np
+
+def load_labels(labels_path: str) -> dict:
+    with open(labels_path, "r") as f:
+        return json.load(f)  # {case_id: int_label}
+
+def scan_csv_files(data_dir: str, pattern="*_lioness.parquet"):
+    dd = Path(data_dir)
+    files = [p for p in dd.glob(pattern) if p.suffix.lower() in (".csv", ".tsv", ".txt")]
+    files.sort()
+    return files
+
+def build_dataset(data_dir: str, labels_path: str, pattern="*_lioness.parquet"):
+    labels = load_labels(labels_path)
+    #print(f"Loaded {len(labels)} labels")
+
+    #files = [p for p in scan_csv_files(data_dir, pattern) if p.stem in labels]  # solo file con label
+
+    #print(f"⚠️  DEBUG: Loaded {len(files)} files")
+    files = list(Path(data_dir).glob("*_lioness.parquet"))
+    #print(f"⚠️  DEBUG: Loaded {len(files)} files_")
+
+    return LazyGraphList(files=files, labels=labels, create_graph_fn=create_Graph_from_Panda)
+
+## for balanced_
+def undersample_majority_files(
+    files,
+    labels_map,
+    minority_label=0,
+    majority_label=1,
+    majority_fraction=None,
+    balance_to_minority=False,
+    seed=42,
+):
+    """
+    files: lista di Path dei *_panda.csv
+    labels_map: dict {case_id: int_label}
+    majority_fraction: se non None, tiene solo quella frazione della classe maggioritaria (es. 0.5)
+    balance_to_minority: se True, ignora majority_fraction e porta i 1 allo stesso numero degli 0
+    """
+
+    rng = np.random.default_rng(seed)
+
+    # ricavo le label in ordine corrispondente ai file
+    case_ids = [p.stem.split("_")[0] for p in files]
+    y_all = np.array([int(labels_map[c]) for c in case_ids], dtype=int)
+
+    idx_min = np.where(y_all == minority_label)[0]
+    idx_maj = np.where(y_all == majority_label)[0]
+
+    n_min = len(idx_min)
+    n_maj = len(idx_maj)
+
+    print(f"[undersample] prima: n_min={n_min}, n_maj={n_maj}")
+
+    if balance_to_minority:
+        # porta i 1 allo stesso numero degli 0
+        target_maj = n_min
+    elif majority_fraction is not None:
+        # tieni solo una frazione dei 1 (es. 0.5 = metà)
+        target_maj = int(n_maj * majority_fraction)
+    else:
+        # nessun cambiamento
+        return files, y_all
+
+    target_maj = max(1, min(target_maj, n_maj))  # sicurezza
+
+    # scegli a caso quali 1 tenere
+    keep_maj = rng.choice(idx_maj, size=target_maj, replace=False)
+    # tieni tutti gli 0
+    keep_idx = np.concatenate([idx_min, keep_maj])
+    rng.shuffle(keep_idx)
+
+    new_files = [files[i] for i in keep_idx]
+    new_y = y_all[keep_idx]
+
+    u, c = np.unique(new_y, return_counts=True)
+    print(f"[undersample] dopo: {dict(zip(u, c))}, tot={len(new_files)}")
+
+    return new_files, new_y
+
+
+def main():
+    MAJORITY_FRACTION = 1
+    BALANCE_TO_MINORITY = False
+    path_hpc="/home/smilies/thesis/yrigoyen/gnn-diseases"
+    data_dir = path_hpc+"/data/processed/lioness_per_sample_parquet_norm/"
+    labels_path = path_hpc+"/data/processed/y_labels.json"
+    
+    #for balanced_
+    labels = load_labels(labels_path)
+    print(f"tot labels loaded: {len(labels)}")
+    #inverting labels: 0 majority label, 1 minority
+    #labels = 1 - labels 
+    files = list(Path(data_dir).glob("*_lioness.parquet"))
+    print(f"tot files loaded: {len(files)}")
+
+    files, y_all = undersample_majority_files(
+        files,
+        labels,
+        minority_label=0,
+        majority_label=1,
+        majority_fraction=MAJORITY_FRACTION,# dimezzo l'1
+        balance_to_minority=BALANCE_TO_MINORITY,
+        seed=42,
+    )
+    dataset= LazyGraphList(files=files, labels=labels,create_graph_fn=create_Graph_from_Panda)
+    #dataset = build_dataset(data_dir, labels_path)
+    avg, per_fold = crossval_graph_cls_progress(
+        dataset,
+        model_name="sage",
+        hidden_dim=64,
+        lr=5e-4,#5e-4
+        weight_decay=5e-4,
+        epochs=50,
+        batch_size=6,
+        n_folds=3,
+        num_workers=6,                 # I/O overlapped (regola in base al server)
+        pin_memory=torch.cuda.is_available(),
+        show_batch_bar=True,
+        seed=42,
+        out_channels=2,
+        log_path="log_SAGE_gex-fpkm-log2_know-like_test1.txt"
+    )
+    print(avg)
+
+if __name__ == "__main__":
+    main()
+

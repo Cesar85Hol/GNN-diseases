@@ -1,0 +1,36 @@
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+Fold 1/3 | epochs:   0%|                                                                                             | 0/50 [00:00<?, ?it/s]
+  Train batches @ epoch 1:   0%|                                                                                    | 0/280 [00:00<?, ?it/s][A
+                                                                                                                                            [A                                                                                                                                            Traceback (most recent call last):
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_LazyList_withgex.py", line 156, in <module>
+    main()
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_LazyList_withgex.py", line 137, in main
+    avg, per_fold = crossval_graph_cls_progress(
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/train_graph_classification_server.py", line 723, in crossval_graph_cls_progress
+    logits = model(batch.x, batch.edge_index, batch.batch, edge_attr=batch.edge_attr ) #edge_weight=batch.edge_weight) #attr[:, 0])
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+TypeError: GCNGraphClassifier.forward() got an unexpected keyword argument 'edge_attr'
+terminate called without an active exception
+/usr/bin/bash: line 3: 707850 Aborted                 (core dumped) python3 -u src/run_train_LazyList_withgex.py
+Fold 1/3 | epochs:   0%|                                                                                             | 0/50 [00:00<?, ?it/s]
+  Train batches @ epoch 1:   0%|                                                                                    | 0/280 [00:00<?, ?it/s][A
+                                                                                                                                            [A                                                                                                                                            Traceback (most recent call last):
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_LazyList_balanced.py", line 134, in <module>
+    main()
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_LazyList_balanced.py", line 115, in main
+    avg, per_fold = crossval_graph_cls_progress(
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/train_graph_classification_server.py", line 723, in crossval_graph_cls_progress
+    logits = model(batch.x, batch.edge_index, batch.batch, edge_attr=batch.edge_attr ) #edge_weight=batch.edge_weight) #attr[:, 0])
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+TypeError: GCNGraphClassifier.forward() got an unexpected keyword argument 'edge_attr'
+terminate called without an active exception
+/usr/bin/bash: line 6: 708516 Aborted                 (core dumped) python3 -u src/run_train_LazyList_balanced.py
+INFO:    Cleaning up image...

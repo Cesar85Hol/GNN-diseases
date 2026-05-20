@@ -1,0 +1,8 @@
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_quick_search.py", line 430
+    "grad_clip": rng.choice([0.0, 2.0])#,([0.0, 1.0, 2.0]),
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+SyntaxError: invalid syntax. Perhaps you forgot a comma?
+INFO:    Cleaning up image...

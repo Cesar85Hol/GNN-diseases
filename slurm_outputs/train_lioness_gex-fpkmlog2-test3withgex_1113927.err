@@ -1,0 +1,24 @@
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+Fold 1/3 | epochs:   0%|                                                                                             | 0/50 [00:00<?, ?it/s]
+  Train batches @ epoch 1:   0%|                                                                                    | 0/280 [00:00<?, ?it/s][A                                                                                                                                            
+                                                                                                                                            [AFold 1/3 | epochs:   0%|                                                                                             | 0/50 [00:15<?, ?it/s]
+  Train batches @ epoch 1:   0%|                                                                                    | 0/280 [00:15<?, ?it/s][A                                                                                                                                            
+                                                                                                                                            [AFold 1/3 | epochs:   0%|                                                                                             | 0/50 [00:16<?, ?it/s]
+  Train batches @ epoch 1:   0%|                                                                                    | 0/280 [00:16<?, ?it/s][A                                                                                                                                            
+                                                                                                                                            [AFold 1/3 | epochs:   0%|                                                                                             | 0/50 [00:16<?, ?it/s]
+  Train batches @ epoch 1:   0%|                                                                                    | 0/280 [00:16<?, ?it/s][A                                                                                                                                            
+                                                                                                                                            [AFold 1/3 | epochs:   0%|                                                                                             | 0/50 [00:16<?, ?it/s]
+  Train batches @ epoch 1:   0%|                                                                                    | 0/280 [00:16<?, ?it/s][A
+                                                                                                                                            [A                                                                                                                                            Traceback (most recent call last):
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_LazyList_withgex.py", line 156, in <module>
+    main()
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_LazyList_withgex.py", line 137, in main
+    avg, per_fold = crossval_graph_cls_progress(
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/train_graph_classification_server.py", line 735, in crossval_graph_cls_progress
+    raise RuntimeError("NaN/inf nei logits")
+RuntimeError: NaN/inf nei logits
+terminate called without an active exception
+INFO:    Cleaning up image...
+/var/spool/slurmd/job1113927/slurm_script: line 16: 2642125 Aborted                 (core dumped) apptainer exec --nv gnn-container_gpu_2710.sif python3 -u src/run_train_LazyList_withgex.py

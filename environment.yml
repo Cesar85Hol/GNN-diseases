@@ -1,0 +1,24 @@
+name: tesi_env
+channels:
+  - conda-forge
+dependencies:
+  - pip
+  - pandas
+  - networkx
+  - matplotlib
+  - scipy
+  - igraph
+  - joblib
+  - statsmodels
+  - click
+  - git
+  - ipykernel
+  - ffmpeg
+  - ipympl
+  - wget
+  - scanpy
+  - pooch
+  - python=3.11.0
+  - bedtools
+  - pybedtools
+  - leidenalg

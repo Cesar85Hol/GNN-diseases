@@ -1,0 +1,16 @@
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+Traceback (most recent call last):
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_LazyList_balanced.py", line 134, in <module>
+    main()
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_LazyList_balanced.py", line 115, in main
+    avg, per_fold = crossval_graph_cls_progress(
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/train_graph_classification_server.py", line 585, in crossval_graph_cls_progress
+    print(dataset[0])
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/graph_csv_lazy_list.py", line 93, in __getitem__
+    data = self.create_graph_fn(df, case_id)
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/utils.py", line 390, in create_Graph_from_Panda
+    force_z = np.clip(force_z, 0.0, 5.0) # 95%ile is 1.17, those higher than 5 are limited to 5 (outliers)
+UnboundLocalError: local variable 'force_z' referenced before assignment
+INFO:    Cleaning up image...

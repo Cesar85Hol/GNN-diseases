@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+*.DS_Store
+
+# large / generated
+*.pkl
+*.npy
+*.npz
+*.pt
+*.parquet
+*.gz
+*.sif
+
+# tabular
+*.csv
+*.tsv
+
+# folders
+data/
+results/

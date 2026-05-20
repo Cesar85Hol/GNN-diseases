@@ -1,0 +1,38 @@
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+Traceback (most recent call last):
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py", line 838, in <module>
+    main()
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py", line 785, in main
+    run_integrated_gradients(
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py", line 471, in run_integrated_gradients
+    return explain_feature_method(
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py", line 369, in explain_feature_method
+    attr = method_obj(forward_x).attribute(x, baselines=baseline, n_steps=ig_steps)
+  File "/usr/local/lib/python3.10/dist-packages/captum/log/dummy_log.py", line 39, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/captum/attr/_core/integrated_gradients.py", line 289, in attribute
+    attributions = self._attribute(
+  File "/usr/local/lib/python3.10/dist-packages/captum/attr/_core/integrated_gradients.py", line 368, in _attribute
+    grads = self.gradient_func(
+  File "/usr/local/lib/python3.10/dist-packages/captum/_utils/gradient.py", line 128, in compute_gradients
+    outputs = _run_forward(forward_fn, inputs, target_ind, additional_forward_args)
+  File "/usr/local/lib/python3.10/dist-packages/captum/_utils/common.py", line 588, in _run_forward
+    output = forward_func(
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py", line 363, in forward_x
+    out = model(x_in, edge_index, batch, edge_weight=edge_weight)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/GNN_classificators.py", line 143, in forward
+    x = global_mean_pool(x, batch)
+  File "/usr/local/lib/python3.10/dist-packages/torch_geometric/nn/pool/glob.py", line 63, in global_mean_pool
+    return scatter(x, batch, dim=dim, dim_size=size, reduce='mean')
+  File "/usr/local/lib/python3.10/dist-packages/torch_geometric/utils/_scatter.py", line 77, in scatter
+    index = broadcast(index, src, dim)
+  File "/usr/local/lib/python3.10/dist-packages/torch_geometric/utils/_scatter.py", line 144, in broadcast
+    return src.view(size).expand_as(ref)
+RuntimeError: The expanded size of the tensor (77824) must match the existing size (1216) at non-singleton dimension 0.  Target sizes: [77824, 128].  Tensor sizes: [1216, 1]
+INFO:    Cleaning up image...

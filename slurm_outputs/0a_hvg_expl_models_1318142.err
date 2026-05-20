@@ -1,0 +1,10 @@
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+Traceback (most recent call last):
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py", line 882, in <module>
+    main()
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py", line 771, in main
+    class_seen = {c: set() for c in range(num_classes)}
+NameError: name 'num_classes' is not defined
+INFO:    Cleaning up image...

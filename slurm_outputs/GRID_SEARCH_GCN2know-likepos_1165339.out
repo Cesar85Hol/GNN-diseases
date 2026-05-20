@@ -1,0 +1,5 @@
+Labels loaded from file: 2374
+Files with labels: 2373
+Dataset size: 2373 n_classes: 3 label_counts: {0: 380, 1: 348, 2: 1645}
+
+[S1 1/24] START cfg={'epochs': 8, 'hidden_dim': 128, 'dropout': 0.2, 'lr': 0.0005, 'weight_decay': 0.0, 'optimizer': 'adamw', 'class_weight_mode': 'balanced', 'effective_beta': 0.99, 'loss_name': 'ce', 'label_smoothing': 0.05, 'focal_gamma': 1.0, 'grad_clip': 2.0, 'edge_weight_mode': 'clip0_5'}

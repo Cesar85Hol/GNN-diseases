@@ -1,0 +1,30 @@
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py:552: UserWarning: The 'target' should not be provided for the explanation type 'model'
+  explanation = explainer(
+Traceback (most recent call last):
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py", line 783, in <module>
+    main()
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py", line 766, in main
+    run_gnnexplainer(
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py", line 552, in run_gnnexplainer
+    explanation = explainer(
+  File "/usr/local/lib/python3.10/dist-packages/torch_geometric/explain/explainer.py", line 205, in __call__
+    explanation = self.algorithm(
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch_geometric/explain/algorithm/gnn_explainer.py", line 122, in forward
+    self._train(model, x, edge_index, target=target, index=index, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch_geometric/explain/algorithm/gnn_explainer.py", line 237, in _train
+    loss.backward()
+  File "/usr/local/lib/python3.10/dist-packages/torch/_tensor.py", line 648, in backward
+    torch.autograd.backward(
+  File "/usr/local/lib/python3.10/dist-packages/torch/autograd/__init__.py", line 353, in backward
+    _engine_run_backward(
+  File "/usr/local/lib/python3.10/dist-packages/torch/autograd/graph.py", line 824, in _engine_run_backward
+    return Variable._execution_engine.run_backward(  # Calls into the C++ engine to run the backward pass
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 7.70 GiB. GPU 0 has a total capacity of 44.43 GiB of which 180.00 MiB is free. Including non-PyTorch memory, this process has 44.25 GiB memory in use. Of the allocated memory 32.14 GiB is allocated by PyTorch, and 11.79 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+INFO:    Cleaning up image...

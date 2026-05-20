@@ -1,0 +1,5 @@
+[load] GEX: data/processed/exp_gex_filtered_forcepos_10k.tsv.gz
+[warning] Removing 1 samples not present in GEX. Example: ['8b8a060d-2b39-42a9-a2ba-fa31e3a1026a']
+[GNNExplainer] graphs used per class: [120, 120, 120]
+[GNNExplainer] per-graph masks in: explain_outputs/fold1/gnnexplainer/per_graph_masks
+Done. Outputs: /home/smilies/thesis/yrigoyen/gnn-diseases/explain_outputs/fold1

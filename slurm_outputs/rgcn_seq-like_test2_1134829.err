@@ -1,0 +1,26 @@
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+Traceback (most recent call last):
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_LazyList_quick_advanced_multiclass.py", line 124, in <module>
+    main()
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_LazyList_quick_advanced_multiclass.py", line 101, in main
+    summary = train_quick_split(
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/train_quick_split_lazylist_multiclass.py", line 160, in train_quick_split
+    logits = forward_model_universal(model, data)
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/train_quick_split_lazylist_multiclass.py", line 85, in forward_model_universal
+    return model(data.x, data.edge_index, data.batch, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/GNN_classificators_advanced.py", line 130, in forward
+    x = F.relu(self.conv1(x, edge_index, edge_type))
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch_geometric/nn/conv/rgcn_conv.py", line 198, in forward
+    assert edge_type is not None
+AssertionError
+INFO:    Cleaning up image...

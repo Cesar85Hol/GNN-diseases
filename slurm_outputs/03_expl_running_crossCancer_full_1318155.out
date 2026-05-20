@@ -1,0 +1,13 @@
+[load] GEX: data/processed/exp_gex_filtered_forcepos_10k.tsv.gz
+unique samples total: 2314
+duplicates encountered: 0
+class 0 unique samples: 212
+class 1 unique samples: 2102
+label counts from labels_json: Counter({1: 2102, 0: 212})
+KEPT ['11d450a3-4578-4444-8ddf-613b5868b683'] y= 1 pred= 1 target= 1 p= 0.5308529734611511
+[shap_like] START attr for sid=['11d450a3-4578-4444-8ddf-613b5868b683'] y=1 x.shape=(1, 7877) n_samples=64
+[shap_like] END attr for sid=['11d450a3-4578-4444-8ddf-613b5868b683'] took 31267.28s
+attr.shape: (1, 7877)
+attr min/max: -0.00010604399722069502 8.412287570536137e-05
+KEPT ['2973fc8f-d20c-4cf3-b183-2ac32df73ae7'] y= 1 pred= 1 target= 1 p= 0.5498716235160828
+[shap_like] START attr for sid=['2973fc8f-d20c-4cf3-b183-2ac32df73ae7'] y=1 x.shape=(1, 7877) n_samples=64

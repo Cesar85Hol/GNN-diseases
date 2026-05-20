@@ -1,0 +1,14 @@
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+/home/smilies/thesis/yrigoyen/gnn-diseases/src/utils.py:428: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  x = torch.tensor(x, dtype=torch.float32)
+Traceback (most recent call last):
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_LazyList_balanced.py", line 134, in <module>
+    main()
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_LazyList_balanced.py", line 115, in main
+    avg, per_fold = crossval_graph_cls_progress(
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/train_graph_classification_server.py", line 586, in crossval_graph_cls_progress
+    print(f" shape dataset: {dataset.shape}")
+AttributeError: 'LazyGraphList' object has no attribute 'shape'
+INFO:    Cleaning up image...

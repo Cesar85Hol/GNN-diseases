@@ -1,0 +1,8 @@
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+Traceback (most recent call last):
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_quick_search_gcn2.py", line 35, in <module>
+    from train_graph_classification_server_multiclass import GCNGraphClassifier, GCN2GraphClassifier,get_device
+ImportError: cannot import name 'GCN2GraphClassifier' from 'train_graph_classification_server_multiclass' (/home/smilies/thesis/yrigoyen/gnn-diseases/src/train_graph_classification_server_multiclass.py)
+INFO:    Cleaning up image...

@@ -1,0 +1,31 @@
+fold_id: 5
+checkpoint: finaltest_GCN2_GRN_forcepos_crossCancer_CV_hvg_1_5_fold5_checkpoint.pt
+n_test_ids: 252
+missing in labels: 0
+missing in gex columns: 0
+processed 50/252
+processed 100/252
+processed 150/252
+processed 200/252
+processed 250/252
+processed 252/252
+
+=== TEST DISTRIBUTIONS ===
+true counts: {0: 42, 1: 210}
+pred counts: {0: 252}
+
+=== CONFUSION MATRIX (pair -> count) ===
+(0, 0) 42
+(1, 0) 210
+
+=== RECALCULATED METRICS ON TEST FOLD ===
+accuracy: 0.16666666666666666
+balanced_accuracy: 0.5
+precision: 0.0
+recall: 0.0
+f1: 0.0
+
+=== METRICS SAVED IN META ===
+{'accuracy': 0.7738095238095238, 'precision': 0.9580838323353293, 'recall': 0.7619047619047619, 'f1': 0.8488063660477454, 'balanced_accuracy': 0.7976190476190477, 'fold_id': 5, 'best_val_bal': 0.7394957983193278, 'best_epoch': 11}
+
+saved predictions to /home/smilies/thesis/yrigoyen/gnn-diseases/explain_artifacts_grn_gcn2_finaltest_crossCancer_centrality_hvg_1_5/debug_fold5_preds.json

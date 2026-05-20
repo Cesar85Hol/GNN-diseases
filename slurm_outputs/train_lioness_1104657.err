@@ -1,0 +1,32 @@
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+Fold 1/3 | epochs:   0%|                                                                                             | 0/50 [00:00<?, ?it/s]
+  Train batches @ epoch 1:   0%|                                                                                    | 0/105 [00:00<?, ?it/s][A
+                                                                                                                                            [A                                                                                                                                            Traceback (most recent call last):
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_LazyList_balanced.py", line 134, in <module>
+    main()
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/run_train_LazyList_balanced.py", line 115, in main
+    avg, per_fold = crossval_graph_cls_progress(
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/train_graph_classification_server.py", line 723, in crossval_graph_cls_progress
+    logits = model(batch.x, batch.edge_index, batch.batch, edge_weight=batch.edge_attr[:, 0])
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/GNN_classificators.py", line 122, in forward
+    x = self.conv2(x, edge_index, edge_weight=edge_weight)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch_geometric/nn/conv/gcn_conv.py", line 263, in forward
+    out = self.propagate(edge_index, x=x, edge_weight=edge_weight)
+  File "/tmp/torch_geometric.nn.conv.gcn_conv_GCNConv_propagate_6rm1ohjw.py", line 209, in propagate
+    out = self.message(
+  File "/usr/local/lib/python3.10/dist-packages/torch_geometric/nn/conv/gcn_conv.py", line 271, in message
+    return x_j if edge_weight is None else edge_weight.view(-1, 1) * x_j
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 16.10 GiB. GPU 0 has a total capacity of 44.43 GiB of which 8.21 GiB is free. Including non-PyTorch memory, this process has 36.17 GiB memory in use. Of the allocated memory 20.24 GiB is allocated by PyTorch, and 15.63 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+terminate called without an active exception
+INFO:    Cleaning up image...
+/var/spool/slurmd/job1104657/slurm_script: line 16: 366286 Aborted                 (core dumped) apptainer exec --nv gnn-container_gpu_2710.sif python3 -u src/run_train_LazyList_balanced.py

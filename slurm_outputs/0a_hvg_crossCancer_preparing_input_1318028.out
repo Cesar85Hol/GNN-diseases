@@ -1,0 +1,63 @@
+=== PASS 1: collect node universe from parquets ===
+[pass1] scanned 50 files, current unique nodes=4783
+[pass1] scanned 100 files, current unique nodes=4783
+[pass1] scanned 150 files, current unique nodes=4783
+[pass1] scanned 200 files, current unique nodes=4783
+[pass1] scanned 250 files, current unique nodes=4783
+[pass1] scanned 300 files, current unique nodes=4783
+[pass1] scanned 350 files, current unique nodes=4783
+[pass1] scanned 400 files, current unique nodes=4783
+[pass1] scanned 450 files, current unique nodes=4783
+[pass1] scanned 500 files, current unique nodes=4783
+[pass1] scanned 550 files, current unique nodes=4783
+[pass1] scanned 600 files, current unique nodes=4783
+[pass1] scanned 650 files, current unique nodes=4783
+[pass1] scanned 700 files, current unique nodes=4783
+[pass1] scanned 750 files, current unique nodes=4783
+[pass1] scanned 800 files, current unique nodes=4783
+[pass1] scanned 850 files, current unique nodes=4783
+[pass1] scanned 900 files, current unique nodes=4783
+[pass1] scanned 950 files, current unique nodes=4783
+[pass1] scanned 1000 files, current unique nodes=4783
+[pass1] scanned 1050 files, current unique nodes=4783
+[pass1] scanned 1100 files, current unique nodes=4783
+[pass1] scanned 1150 files, current unique nodes=4783
+[pass1] scanned 1200 files, current unique nodes=4783
+[pass1] scanned 1250 files, current unique nodes=4783
+[pass1] DONE. Unique nodes=4783
+Saved gene_names.json with 4783 nodes
+=== FILTER GEX MATRIX to selected genes ===
+[gex] DONE. kept_genes=1216, processed_rows=2791, saved=/home/smilies/thesis/yrigoyen/gnn-diseases/data/processed/exp_gex_filtered_forcepos_10k_CC15.tsv.gz
+=== PASS 2: rewrite filtered parquets and/or save edge arrays ===
+[pass2] processed 50/1262 files
+[pass2] processed 100/1262 files
+[pass2] processed 150/1262 files
+[pass2] processed 200/1262 files
+[pass2] processed 250/1262 files
+[pass2] processed 300/1262 files
+[pass2] processed 350/1262 files
+[pass2] processed 400/1262 files
+[pass2] processed 450/1262 files
+[pass2] processed 500/1262 files
+[pass2] processed 550/1262 files
+[pass2] processed 600/1262 files
+[pass2] processed 650/1262 files
+[pass2] processed 700/1262 files
+[pass2] processed 750/1262 files
+[pass2] processed 800/1262 files
+[pass2] processed 850/1262 files
+[pass2] processed 900/1262 files
+[pass2] processed 950/1262 files
+[pass2] processed 1000/1262 files
+[pass2] processed 1050/1262 files
+[pass2] processed 1100/1262 files
+[pass2] processed 1150/1262 files
+[pass2] processed 1200/1262 files
+[pass2] processed 1250/1262 files
+[pass2] DONE.
+All done.
+Outputs:
+ - /home/smilies/thesis/yrigoyen/gnn-diseases/data/processed/exp_meta_prepared_forcepos_CC15/gene_names.json
+ - /home/smilies/thesis/yrigoyen/gnn-diseases/data/processed/exp_gex_filtered_forcepos_10k_CC15.tsv.gz
+ - /home/smilies/thesis/yrigoyen/gnn-diseases/data/processed/exp_lioness_forcepos_parquet_norm_CC15
+ - /home/smilies/thesis/yrigoyen/gnn-diseases/data/processed/exp_edges_npz_forcepos_CC15

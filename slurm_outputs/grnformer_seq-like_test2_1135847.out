@@ -1,0 +1,22 @@
+tot labels loaded: 2374
+tot files loaded: 2516
+files with labels: 2373
+Detected n_classes: 3  unique: [0, 1, 2]
+old n classes  2374
+[Epoch 001] loss=22.4066 | val_bal=0.3323 | macro_f1=0.2723 | pred_frac=[0.         0.00210526 0.99789474]
+[Epoch 002] loss=12.2920 | val_bal=0.2656 | macro_f1=0.2327 | pred_frac=[0.   0.52 0.48]
+[Epoch 003] loss=5.6103 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 004] loss=3.1592 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 005] loss=1.8170 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 006] loss=1.6980 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 007] loss=1.5942 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 008] loss=1.6311 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 009] loss=1.5629 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 010] loss=1.6553 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+[Epoch 011] loss=1.6219 | val_bal=0.3333 | macro_f1=0.2728 | pred_frac=[0. 0. 1.]
+Early stopping at epoch 11 (best epoch 3, best val_bal=0.3333)
+
+Saved logs:
+- CSV:  logs_quick_GIN_seq-like_test2/grnformer_seed42.csv
+- JSON: logs_quick_GIN_seq-like_test2/grnformer_seed42.json
+- CKPT: logs_quick_GIN_seq-like_test2/grnformer_seed42.pt

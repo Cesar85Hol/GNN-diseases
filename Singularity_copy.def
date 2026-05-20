@@ -1,0 +1,54 @@
+
+Bootstrap: docker
+From: ubuntu:22.04
+
+%post
+
+    ln -fs /usr/share/zoneinfo/Europe/Rome /etc/localtime
+    export DEBIAN_FRONTEND=noninteractive
+    echo "export DEBIAN_FRONTEND=noninteractive" >> $SINGULARITY_ENVIRONMENT
+
+    apt update -y
+    apt upgrade -y
+
+    apt install python3.10 -y
+    apt install python3-pip -y
+    apt install python-is-python3 -y
+    apt install python3-venv -y
+    apt install vim -y
+    apt install git -y
+    apt install bedtools
+    #apt install -y cuda-toolkit-12-6
+    #apt install pybedtools
+
+    pip --no-cache-dir install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118
+    pip --no-cache-dir install numpy
+    pip --no-cache-dir install jupyter
+    pip --no-cache-dir install PyYAML
+    pip --no-cache-dir install tqdm
+    pip --no-cache-dir install wandb
+    pip --no-cache-dir install pctk
+    pip --no-cache-dir install pandas
+    pip --no-cache-dir install networkx
+    pip --no-cache-dir install matplotlib
+    pip --no-cache-dir install scipy
+    pip --no-cache-dir install igraph
+    pip --no-cache-dir install joblib
+    pip --no-cache-dir install statsmodels
+    pip --no-cache-dir install click
+    pip --no-cache-dir install ipykernel
+    pip --no-cache-dir install ffmpeg
+    pip --no-cache-dir install ipympl
+    pip --no-cache-dir install wget
+    pip --no-cache-dir install scanpy
+    pip --no-cache-dir install pooch
+    #pip --no-cache-dir install bedtools
+    #pip --no-cache-dir install pybedtools
+    pip --no-cache-dir install leidenalg
+    pip --no-cache-dir install netZooPy
+    pip --no-cache-dir install torch_geometric
+    pip --no-cache-dir install cupy-cuda11x
+    pip --no-cache-dir install pyarrow
+
+%runscript
+    exec "$@"

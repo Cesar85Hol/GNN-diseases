@@ -1,0 +1,9 @@
+START withgex Sun Jan 18 01:24:30 AM UTC 2026
+tot genes in expression df loaded: 4797
+tot labels loaded: 2374
+tot files loaded: 2516
+Running on device: cuda
+START balanced Sun Jan 18 01:24:30 AM UTC 2026
+tot labels loaded: 2374
+tot files loaded: 2516
+Running on device: cuda

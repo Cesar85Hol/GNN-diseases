@@ -1,0 +1,10 @@
+[load] GEX: data/processed/exp_gex_filtered_forcepos_10k_CC15.tsv.gz
+unique samples total: 1262
+duplicates encountered: 0
+class 0 unique samples: 212
+class 1 unique samples: 1050
+label counts from labels_json: Counter({1: 1050, 0: 212})
+KEPT ['d0b7f0c0-4155-4069-986e-595d66299b8b'] y= 0 pred= 0 target= 0 p= 0.9999629259109497
+attr.shape: (1, 1216)
+attr min/max: -0.04490307345986366 0.05503537878394127
+KEPT ['cc502455-f72f-491d-9486-a344e169dcfc'] y= 0 pred= 0 target= 0 p= 0.9999228715896606

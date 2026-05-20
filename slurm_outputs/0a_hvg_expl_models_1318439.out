@@ -1,0 +1,214 @@
+[load] GEX: data/processed/gex_matrix_total_hvg_pipeline_cc1_5.tsv
+tot labels loaded: 1262
+tot files loaded: 1262
+files with labels: 1262
+files kept for split='test': 252
+unique samples total: 252
+duplicates encountered: 0
+label counts from labels_json: Counter({1: 210, 0: 42})
+KEPT 741fb6d6-364f-47a0-a262-f18235c48fc4 y= 0 pred= 0 target= 0 p= 0.5048190951347351
+[shap_like] START attr for sid=741fb6d6-364f-47a0-a262-f18235c48fc4 y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=741fb6d6-364f-47a0-a262-f18235c48fc4 took 1695.20s
+attr.shape: (1, 4783)
+attr min/max: -0.0004861349589191377 0.00772653054445982
+KEPT 0ba03a16-3c4f-4118-91aa-53d4a7c00d38 y= 1 pred= 1 target= 1 p= 0.5033161044120789
+[shap_like] START attr for sid=0ba03a16-3c4f-4118-91aa-53d4a7c00d38 y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=0ba03a16-3c4f-4118-91aa-53d4a7c00d38 took 1458.89s
+attr.shape: (1, 4783)
+attr min/max: -0.006511667277663946 0.0015175044536590576
+KEPT c102587f-0390-4dd5-8b35-d819e0083134 y= 1 pred= 1 target= 1 p= 0.5003818273544312
+[shap_like] START attr for sid=c102587f-0390-4dd5-8b35-d819e0083134 y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=c102587f-0390-4dd5-8b35-d819e0083134 took 1080.56s
+attr.shape: (1, 4783)
+attr min/max: -0.008057047612965107 0.0010756461415439844
+KEPT b47b2efb-02e1-4729-95ad-de05fb551bc7 y= 1 pred= 1 target= 1 p= 0.5001110434532166
+[shap_like] START attr for sid=b47b2efb-02e1-4729-95ad-de05fb551bc7 y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=b47b2efb-02e1-4729-95ad-de05fb551bc7 took 1073.70s
+attr.shape: (1, 4783)
+attr min/max: -0.004700399935245514 0.0013400968164205551
+KEPT 3823e741-c29c-431e-9397-4d16a30ec473 y= 1 pred= 1 target= 1 p= 0.5017239451408386
+[shap_like] START attr for sid=3823e741-c29c-431e-9397-4d16a30ec473 y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=3823e741-c29c-431e-9397-4d16a30ec473 took 1149.22s
+attr.shape: (1, 4783)
+attr min/max: -0.006989371031522751 0.0015294291079044342
+KEPT 94027f46-390c-4dda-ab89-cb1ac0a291cd y= 1 pred= 1 target= 1 p= 0.5014011859893799
+[shap_like] START attr for sid=94027f46-390c-4dda-ab89-cb1ac0a291cd y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=94027f46-390c-4dda-ab89-cb1ac0a291cd took 1135.02s
+attr.shape: (1, 4783)
+attr min/max: -0.0055320472456514835 0.0006356346420943737
+KEPT bb7098ae-862b-488c-b67e-01ed682ec783 y= 1 pred= 1 target= 1 p= 0.5034373998641968
+[shap_like] START attr for sid=bb7098ae-862b-488c-b67e-01ed682ec783 y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=bb7098ae-862b-488c-b67e-01ed682ec783 took 1085.71s
+attr.shape: (1, 4783)
+attr min/max: -0.006502935662865639 0.0013911391142755747
+KEPT 07aa7c0a-ef47-495a-93be-b23a799d71d8 y= 1 pred= 1 target= 1 p= 0.5147947072982788
+[shap_like] START attr for sid=07aa7c0a-ef47-495a-93be-b23a799d71d8 y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=07aa7c0a-ef47-495a-93be-b23a799d71d8 took 1426.63s
+attr.shape: (1, 4783)
+attr min/max: -0.00293216435238719 0.0014017922803759575
+KEPT e548b6da-7025-48ef-bac6-50dcf66abe71 y= 1 pred= 1 target= 1 p= 0.5050768852233887
+[shap_like] START attr for sid=e548b6da-7025-48ef-bac6-50dcf66abe71 y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=e548b6da-7025-48ef-bac6-50dcf66abe71 took 1207.12s
+attr.shape: (1, 4783)
+attr min/max: -0.0029699448496103287 0.000905988272279501
+KEPT 7289e7d5-65af-4d53-a4de-2691991d90d6 y= 1 pred= 1 target= 1 p= 0.5045695304870605
+[shap_like] START attr for sid=7289e7d5-65af-4d53-a4de-2691991d90d6 y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=7289e7d5-65af-4d53-a4de-2691991d90d6 took 1209.55s
+attr.shape: (1, 4783)
+attr min/max: -0.003580785123631358 0.0011649711523205042
+KEPT 1924888b-3b46-4079-a403-d758975a37bd y= 1 pred= 1 target= 1 p= 0.5010181069374084
+[shap_like] START attr for sid=1924888b-3b46-4079-a403-d758975a37bd y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=1924888b-3b46-4079-a403-d758975a37bd took 1164.56s
+attr.shape: (1, 4783)
+attr min/max: -0.0059503247030079365 0.0013409943785518408
+KEPT b1e1ae0d-4558-4d30-9b20-79aa40fa5a2a y= 1 pred= 1 target= 1 p= 0.5043394565582275
+[shap_like] START attr for sid=b1e1ae0d-4558-4d30-9b20-79aa40fa5a2a y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=b1e1ae0d-4558-4d30-9b20-79aa40fa5a2a took 1078.32s
+attr.shape: (1, 4783)
+attr min/max: -0.00593431293964386 0.001156721729785204
+KEPT 13fc37db-3160-4e82-bd63-52fc295e0e19 y= 1 pred= 1 target= 1 p= 0.5037699937820435
+[shap_like] START attr for sid=13fc37db-3160-4e82-bd63-52fc295e0e19 y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=13fc37db-3160-4e82-bd63-52fc295e0e19 took 1076.45s
+attr.shape: (1, 4783)
+attr min/max: -0.004166074097156525 0.0014160817954689264
+KEPT 1babcd23-5abc-4f27-b367-a093590e9f6d y= 1 pred= 1 target= 1 p= 0.520962655544281
+[shap_like] START attr for sid=1babcd23-5abc-4f27-b367-a093590e9f6d y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=1babcd23-5abc-4f27-b367-a093590e9f6d took 1417.56s
+attr.shape: (1, 4783)
+attr min/max: -0.0025433702394366264 0.000723222503438592
+KEPT a5e348aa-d0fd-40fb-a171-b51a36e53612 y= 1 pred= 1 target= 1 p= 0.5006376504898071
+[shap_like] START attr for sid=a5e348aa-d0fd-40fb-a171-b51a36e53612 y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=a5e348aa-d0fd-40fb-a171-b51a36e53612 took 1314.60s
+attr.shape: (1, 4783)
+attr min/max: -0.0065380907617509365 0.0007487393449991941
+KEPT 65c868ba-94ed-43f2-bfd1-814979ee9486 y= 1 pred= 1 target= 1 p= 0.5019893646240234
+[shap_like] START attr for sid=65c868ba-94ed-43f2-bfd1-814979ee9486 y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=65c868ba-94ed-43f2-bfd1-814979ee9486 took 1131.94s
+attr.shape: (1, 4783)
+attr min/max: -0.002619587816298008 0.0014219020958989859
+KEPT 47bdf86d-922f-4615-b7dc-8b19a0cbcf60 y= 1 pred= 1 target= 1 p= 0.5118727087974548
+[shap_like] START attr for sid=47bdf86d-922f-4615-b7dc-8b19a0cbcf60 y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=47bdf86d-922f-4615-b7dc-8b19a0cbcf60 took 1536.43s
+attr.shape: (1, 4783)
+attr min/max: -0.005895312875509262 0.0010511830914765596
+KEPT ba295155-272e-43eb-9d6a-e4c9c392e68b y= 1 pred= 1 target= 1 p= 0.5007315278053284
+[shap_like] START attr for sid=ba295155-272e-43eb-9d6a-e4c9c392e68b y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=ba295155-272e-43eb-9d6a-e4c9c392e68b took 1127.35s
+attr.shape: (1, 4783)
+attr min/max: -0.006472739391028881 0.0011509871110320091
+KEPT 4c6f18b9-eb4c-4b7f-90ee-0c3194407be7 y= 1 pred= 1 target= 1 p= 0.5031492710113525
+[shap_like] START attr for sid=4c6f18b9-eb4c-4b7f-90ee-0c3194407be7 y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=4c6f18b9-eb4c-4b7f-90ee-0c3194407be7 took 1183.10s
+attr.shape: (1, 4783)
+attr min/max: -0.0041206832975149155 0.001402432331815362
+KEPT 93f8d395-2512-41fc-992e-236b706dd281 y= 1 pred= 1 target= 1 p= 0.5022177696228027
+[shap_like] START attr for sid=93f8d395-2512-41fc-992e-236b706dd281 y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=93f8d395-2512-41fc-992e-236b706dd281 took 1204.10s
+attr.shape: (1, 4783)
+attr min/max: -0.0057891723699867725 0.0010479697957634926
+KEPT c8e8f4e7-7aae-41f7-9d36-5938d2c2fc04 y= 1 pred= 1 target= 1 p= 0.5056453347206116
+[shap_like] START attr for sid=c8e8f4e7-7aae-41f7-9d36-5938d2c2fc04 y=1 x.shape=(1, 4783)
+[shap_like] END attr for sid=c8e8f4e7-7aae-41f7-9d36-5938d2c2fc04 took 1368.00s
+attr.shape: (1, 4783)
+attr min/max: -0.0052161323837935925 0.0013743606396019459
+KEPT d0b7f0c0-4155-4069-986e-595d66299b8b y= 0 pred= 0 target= 0 p= 0.5046627521514893
+[shap_like] START attr for sid=d0b7f0c0-4155-4069-986e-595d66299b8b y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=d0b7f0c0-4155-4069-986e-595d66299b8b took 1138.63s
+attr.shape: (1, 4783)
+attr min/max: -0.0011589673813432455 0.0030864158179610968
+KEPT 8650bf5b-f8b8-46c8-b9fe-c2482263e2c6 y= 0 pred= 0 target= 0 p= 0.5057334899902344
+[shap_like] START attr for sid=8650bf5b-f8b8-46c8-b9fe-c2482263e2c6 y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=8650bf5b-f8b8-46c8-b9fe-c2482263e2c6 took 1127.50s
+attr.shape: (1, 4783)
+attr min/max: -0.0013021000195294619 0.0028797939885407686
+KEPT 8ce6ef7b-7833-4994-a51b-ec59ddcab93d y= 0 pred= 0 target= 0 p= 0.501574695110321
+[shap_like] START attr for sid=8ce6ef7b-7833-4994-a51b-ec59ddcab93d y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=8ce6ef7b-7833-4994-a51b-ec59ddcab93d took 1093.18s
+attr.shape: (1, 4783)
+attr min/max: -0.0010259416885674 0.0031740169506520033
+KEPT c3a49d08-62a1-403e-a55c-50ac21596820 y= 0 pred= 0 target= 0 p= 0.5027636885643005
+[shap_like] START attr for sid=c3a49d08-62a1-403e-a55c-50ac21596820 y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=c3a49d08-62a1-403e-a55c-50ac21596820 took 1193.96s
+attr.shape: (1, 4783)
+attr min/max: -0.0010315855033695698 0.003105553099885583
+KEPT ee51c988-6c72-4d50-8e40-bcfaa2930969 y= 0 pred= 0 target= 0 p= 0.5020722150802612
+[shap_like] START attr for sid=ee51c988-6c72-4d50-8e40-bcfaa2930969 y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=ee51c988-6c72-4d50-8e40-bcfaa2930969 took 1049.34s
+attr.shape: (1, 4783)
+attr min/max: -0.0010525770485401154 0.0031449024099856615
+KEPT 326c3ce2-341a-4500-903e-99e8c1c247b0 y= 0 pred= 0 target= 0 p= 0.5021772980690002
+[shap_like] START attr for sid=326c3ce2-341a-4500-903e-99e8c1c247b0 y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=326c3ce2-341a-4500-903e-99e8c1c247b0 took 1197.48s
+attr.shape: (1, 4783)
+attr min/max: -0.0008613623213022947 0.0031132425647228956
+KEPT 628fe986-8644-43c0-8cf5-7388138a8fa4 y= 0 pred= 0 target= 0 p= 0.5023361444473267
+[shap_like] START attr for sid=628fe986-8644-43c0-8cf5-7388138a8fa4 y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=628fe986-8644-43c0-8cf5-7388138a8fa4 took 1128.41s
+attr.shape: (1, 4783)
+attr min/max: -0.0011105905286967754 0.0031363500747829676
+KEPT add26bb5-ef87-4119-9f67-91c858ab32c2 y= 0 pred= 0 target= 0 p= 0.5081629157066345
+[shap_like] START attr for sid=add26bb5-ef87-4119-9f67-91c858ab32c2 y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=add26bb5-ef87-4119-9f67-91c858ab32c2 took 1107.79s
+attr.shape: (1, 4783)
+attr min/max: -0.0010806962382048368 0.002822090871632099
+KEPT 828aaad5-3812-4cc2-8f72-dfbc1a973648 y= 0 pred= 0 target= 0 p= 0.5057497024536133
+[shap_like] START attr for sid=828aaad5-3812-4cc2-8f72-dfbc1a973648 y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=828aaad5-3812-4cc2-8f72-dfbc1a973648 took 1113.39s
+attr.shape: (1, 4783)
+attr min/max: -0.0011626007035374641 0.0031740025151520967
+KEPT ad7aecff-3b98-4223-8fa7-7b2e971092ae y= 0 pred= 0 target= 0 p= 0.5027850270271301
+[shap_like] START attr for sid=ad7aecff-3b98-4223-8fa7-7b2e971092ae y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=ad7aecff-3b98-4223-8fa7-7b2e971092ae took 1083.89s
+attr.shape: (1, 4783)
+attr min/max: -0.0008615497499704361 0.0032247554045170546
+KEPT d86e4be9-157e-4c4c-b809-dfa21797743f y= 0 pred= 0 target= 0 p= 0.5050090551376343
+[shap_like] START attr for sid=d86e4be9-157e-4c4c-b809-dfa21797743f y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=d86e4be9-157e-4c4c-b809-dfa21797743f took 1098.49s
+attr.shape: (1, 4783)
+attr min/max: -0.001126494025811553 0.002888204762712121
+KEPT d64386a4-484b-4057-995d-bea7ce3049ec y= 0 pred= 0 target= 0 p= 0.5045345425605774
+[shap_like] START attr for sid=d64386a4-484b-4057-995d-bea7ce3049ec y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=d64386a4-484b-4057-995d-bea7ce3049ec took 1112.66s
+attr.shape: (1, 4783)
+attr min/max: -0.001109956530854106 0.0031829755753278732
+KEPT cadf5f9c-799c-4ca0-bbd5-3a2fad2cefd3 y= 0 pred= 0 target= 0 p= 0.506056547164917
+[shap_like] START attr for sid=cadf5f9c-799c-4ca0-bbd5-3a2fad2cefd3 y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=cadf5f9c-799c-4ca0-bbd5-3a2fad2cefd3 took 1101.35s
+attr.shape: (1, 4783)
+attr min/max: -0.0011341131757944822 0.0029057362116873264
+KEPT f1ac4efc-f468-435b-8654-256a8dcb0994 y= 0 pred= 0 target= 0 p= 0.5040801167488098
+[shap_like] START attr for sid=f1ac4efc-f468-435b-8654-256a8dcb0994 y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=f1ac4efc-f468-435b-8654-256a8dcb0994 took 1145.60s
+attr.shape: (1, 4783)
+attr min/max: -0.0010285729076713324 0.002943105064332485
+KEPT 3ed5cb5b-c7ef-4af6-a06b-ad71036a7c3d y= 0 pred= 0 target= 0 p= 0.5037559270858765
+[shap_like] START attr for sid=3ed5cb5b-c7ef-4af6-a06b-ad71036a7c3d y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=3ed5cb5b-c7ef-4af6-a06b-ad71036a7c3d took 1127.71s
+attr.shape: (1, 4783)
+attr min/max: -0.001067133154720068 0.00258146901614964
+KEPT f11eac5f-d08f-4eaa-b11d-2f838c61ce42 y= 0 pred= 0 target= 0 p= 0.5058593153953552
+[shap_like] START attr for sid=f11eac5f-d08f-4eaa-b11d-2f838c61ce42 y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=f11eac5f-d08f-4eaa-b11d-2f838c61ce42 took 1130.74s
+attr.shape: (1, 4783)
+attr min/max: -0.0011486457660794258 0.002768009901046753
+KEPT 653bd827-1fc9-4459-aa97-65f4eb0b507c y= 0 pred= 0 target= 0 p= 0.5067400336265564
+[shap_like] START attr for sid=653bd827-1fc9-4459-aa97-65f4eb0b507c y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=653bd827-1fc9-4459-aa97-65f4eb0b507c took 1240.02s
+attr.shape: (1, 4783)
+attr min/max: -0.0007952162995934486 0.0028979331254959106
+KEPT 803c2107-7739-4a6c-bb2e-6ed3478c0491 y= 0 pred= 0 target= 0 p= 0.501384973526001
+[shap_like] START attr for sid=803c2107-7739-4a6c-bb2e-6ed3478c0491 y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=803c2107-7739-4a6c-bb2e-6ed3478c0491 took 1140.01s
+attr.shape: (1, 4783)
+attr min/max: -0.0010750049259513617 0.002587859285995364
+KEPT 385a5e20-f719-4123-ac4a-9c7c8988065d y= 0 pred= 0 target= 0 p= 0.5000795125961304
+[shap_like] START attr for sid=385a5e20-f719-4123-ac4a-9c7c8988065d y=0 x.shape=(1, 4783)
+[shap_like] END attr for sid=385a5e20-f719-4123-ac4a-9c7c8988065d took 1069.32s
+attr.shape: (1, 4783)
+attr min/max: -0.0011191072408109903 0.002456552814692259
+[shap_like] graphs used per class: [20, 20]
+[shap_like] kept_true_classes: {0: 20, 1: 20}
+[shap_like] kept_pred_classes: {0: 20, 1: 20}
+[shap_like] unique_sample_ids: 40
+[shap_like] duplicate_sample_ids_seen: 0
+[shap_like] skipped_wrong=27 skipped_low_conf=0 skipped_quota=185

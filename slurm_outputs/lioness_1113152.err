@@ -1,0 +1,9 @@
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+Creating Lioness parquet files:   0%|          | 0/2516 [00:00<?, ?it/s]Creating Lioness parquet files:   0%|          | 0/2516 [00:00<?, ?it/s]
+Traceback (most recent call last):
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/lioness_single_creation.py", line 219, in <module>
+    out_path = out_dir / f"{s}_lioness.parquet"
+TypeError: unsupported operand type(s) for /: 'str' and 'str'
+INFO:    Cleaning up image...

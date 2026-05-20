@@ -1,0 +1,42 @@
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+Traceback (most recent call last):
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py", line 1166, in <module>
+    main()
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py", line 1113, in main
+    run_integrated_gradients(
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py", line 771, in run_integrated_gradients
+    return explain_feature_method(
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py", line 643, in explain_feature_method
+    attr = method_obj(forward_x).attribute(
+  File "/usr/local/lib/python3.10/dist-packages/captum/log/dummy_log.py", line 39, in wrapper
+    return func(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/captum/attr/_core/integrated_gradients.py", line 289, in attribute
+    attributions = self._attribute(
+  File "/usr/local/lib/python3.10/dist-packages/captum/attr/_core/integrated_gradients.py", line 368, in _attribute
+    grads = self.gradient_func(
+  File "/usr/local/lib/python3.10/dist-packages/captum/_utils/gradient.py", line 128, in compute_gradients
+    outputs = _run_forward(forward_fn, inputs, target_ind, additional_forward_args)
+  File "/usr/local/lib/python3.10/dist-packages/captum/_utils/common.py", line 588, in _run_forward
+    output = forward_func(
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/explainer_graph_classifier_new.py", line 625, in forward_x
+    out = model(x_rep, edge_index_rep, batch_rep, edge_weight=edge_weight_rep)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/GNN_classificators.py", line 134, in forward
+    x = self.conv1(x, x0, edge_index, edge_weight=edge_weight)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1751, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch/nn/modules/module.py", line 1762, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/usr/local/lib/python3.10/dist-packages/torch_geometric/nn/conv/gcn2_conv.py", line 138, in forward
+    x = self.propagate(edge_index, x=x, edge_weight=edge_weight)
+  File "/tmp/torch_geometric.nn.conv.gcn2_conv_GCN2Conv_propagate_8ddti7_i.py", line 209, in propagate
+    out = self.message(
+  File "/usr/local/lib/python3.10/dist-packages/torch_geometric/nn/conv/gcn2_conv.py", line 156, in message
+    return x_j if edge_weight is None else edge_weight.view(-1, 1) * x_j
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 19.30 GiB. GPU 0 has a total capacity of 44.43 GiB of which 19.17 GiB is free. Including non-PyTorch memory, this process has 25.25 GiB memory in use. Of the allocated memory 21.48 GiB is allocated by PyTorch, and 3.46 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+INFO:    Cleaning up image...

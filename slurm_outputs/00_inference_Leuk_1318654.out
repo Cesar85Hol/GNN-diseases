@@ -1,0 +1,44 @@
+fold_id: 4
+n_test_sample_ids: 474
+dataset size after filtering: 474
+processed 25/474
+processed 50/474
+processed 75/474
+processed 100/474
+processed 125/474
+processed 150/474
+processed 175/474
+processed 200/474
+processed 225/474
+processed 250/474
+processed 275/474
+processed 300/474
+processed 325/474
+processed 350/474
+processed 375/474
+processed 400/474
+processed 425/474
+processed 450/474
+processed 474/474
+
+=== DONE ===
+Saved:
+- /home/smilies/thesis/yrigoyen/gnn-diseases/inference_outputs_leukemia_fold4/predictions_test_fold.json
+- /home/smilies/thesis/yrigoyen/gnn-diseases/inference_outputs_leukemia_fold4/predictions_test_fold.csv
+- /home/smilies/thesis/yrigoyen/gnn-diseases/inference_outputs_leukemia_fold4/y_true.npy
+- /home/smilies/thesis/yrigoyen/gnn-diseases/inference_outputs_leukemia_fold4/y_pred.npy
+- /home/smilies/thesis/yrigoyen/gnn-diseases/inference_outputs_leukemia_fold4/y_prob.npy
+- /home/smilies/thesis/yrigoyen/gnn-diseases/inference_outputs_leukemia_fold4/confusion_matrix.csv
+- /home/smilies/thesis/yrigoyen/gnn-diseases/inference_outputs_leukemia_fold4/metrics_summary.json
+
+Metrics:
+accuracy: 0.6856540084388185
+balanced_accuracy: 0.7180147794710333
+precision_macro: 0.6145181518151815
+recall_macro: 0.7180147794710333
+f1_macro: 0.6421961284751015
+precision_weighted: 0.7545849312779379
+recall_weighted: 0.6856540084388185
+f1_weighted: 0.7008215171205463
+n_test_samples: 474
+n_classes: 3

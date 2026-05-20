@@ -1,0 +1,269 @@
+Labels loaded from file: 2374
+Files with labels: 2373
+Dataset size: 2373 n_classes: 3 label_counts: {0: 380, 1: 348, 2: 1645}
+
+[S1 1/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.2, 'lr': 0.0005, 'weight_decay': 0.0005, 'optimizer': 'adamw', 'class_weight_mode': 'balanced', 'effective_beta': 0.99, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 2.0, 'grad_clip': 2.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.4761 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.4807 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 003/008] loss=0.4431 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 004/008] loss=0.4262 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 005/008] loss=0.4435 | val_bal=0.3323 | val_f1=0.2723
+  [epoch 006/008] loss=0.4255 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 007/008] loss=0.4226 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 008/008] loss=0.4229 | val_bal=0.3323 | val_f1=0.2723
+[S1 1/24] DONE best_val_bal=0.3333 best_epoch=1 time=12607.1s
+
+[S1 2/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.2, 'lr': 0.0005, 'weight_decay': 0.0005, 'optimizer': 'adamw', 'class_weight_mode': 'inverse', 'effective_beta': 0.999, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 1.0, 'grad_clip': 2.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.7055 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.6934 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 003/008] loss=0.6868 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 004/008] loss=0.6880 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 005/008] loss=0.6755 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 006/008] loss=0.6768 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 007/008] loss=0.6681 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 008/008] loss=0.6440 | val_bal=0.3333 | val_f1=0.2728
+[S1 2/24] DONE best_val_bal=0.3333 best_epoch=1 time=12335.6s
+
+[S1 3/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.2, 'lr': 0.0005, 'weight_decay': 0.0, 'optimizer': 'adamw', 'class_weight_mode': 'balanced', 'effective_beta': 0.99, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 2.0, 'grad_clip': 2.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.5527 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.5233 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 003/008] loss=0.5021 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 004/008] loss=0.5180 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 005/008] loss=0.4979 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 006/008] loss=0.4545 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 007/008] loss=0.4679 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 008/008] loss=0.4339 | val_bal=0.3333 | val_f1=0.2728
+[S1 3/24] DONE best_val_bal=0.3333 best_epoch=1 time=12309.9s
+
+[S1 4/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.2, 'lr': 0.0005, 'weight_decay': 0.0005, 'optimizer': 'adamw', 'class_weight_mode': 'balanced', 'effective_beta': 0.99, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 2.0, 'grad_clip': 0.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.3074 | val_bal=0.5871 | val_f1=0.3083
+  [epoch 002/008] loss=0.3012 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 003/008] loss=0.2977 | val_bal=0.3480 | val_f1=0.1247
+  [epoch 004/008] loss=0.2945 | val_bal=0.3323 | val_f1=0.2723
+  [epoch 005/008] loss=0.2888 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 006/008] loss=0.2812 | val_bal=0.3580 | val_f1=0.3274
+  [epoch 007/008] loss=0.2782 | val_bal=0.4930 | val_f1=0.3828
+  [epoch 008/008] loss=0.2707 | val_bal=0.4046 | val_f1=0.2201
+[S1 4/24] DONE best_val_bal=0.5871 best_epoch=1 time=12305.9s
+
+[S1 5/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.4, 'lr': 0.0005, 'weight_decay': 0.0, 'optimizer': 'adamw', 'class_weight_mode': 'inverse', 'effective_beta': 0.99, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 1.0, 'grad_clip': 2.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.6996 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.6835 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 003/008] loss=0.6563 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 004/008] loss=0.6664 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 005/008] loss=0.6782 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 006/008] loss=0.6342 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 007/008] loss=0.6613 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 008/008] loss=0.6146 | val_bal=0.3333 | val_f1=0.2728
+[S1 5/24] DONE best_val_bal=0.3333 best_epoch=1 time=12334.9s
+
+[S1 6/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.4, 'lr': 0.0005, 'weight_decay': 0.0, 'optimizer': 'adamw', 'class_weight_mode': 'balanced', 'effective_beta': 0.999, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 1.0, 'grad_clip': 2.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.7494 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.6640 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 003/008] loss=0.6713 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 004/008] loss=0.6534 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 005/008] loss=0.6632 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 006/008] loss=0.6590 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 007/008] loss=0.6726 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 008/008] loss=0.6808 | val_bal=0.3333 | val_f1=0.2728
+[S1 6/24] DONE best_val_bal=0.3333 best_epoch=1 time=12349.6s
+
+[S1 7/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.2, 'lr': 0.0005, 'weight_decay': 0.0005, 'optimizer': 'adamw', 'class_weight_mode': 'balanced', 'effective_beta': 0.999, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 2.0, 'grad_clip': 2.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.5096 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.4956 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 003/008] loss=0.4667 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 004/008] loss=0.4719 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 005/008] loss=0.4520 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 006/008] loss=0.4635 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 007/008] loss=0.4765 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 008/008] loss=0.4658 | val_bal=0.3333 | val_f1=0.2728
+[S1 7/24] DONE best_val_bal=0.3333 best_epoch=1 time=12338.8s
+
+[S1 8/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.4, 'lr': 0.0005, 'weight_decay': 0.0005, 'optimizer': 'adamw', 'class_weight_mode': 'inverse', 'effective_beta': 0.999, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 2.0, 'grad_clip': 2.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.4935 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.4872 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 003/008] loss=0.4531 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 004/008] loss=0.4432 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 005/008] loss=0.4389 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 006/008] loss=0.4495 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 007/008] loss=0.4192 | val_bal=0.3323 | val_f1=0.2723
+  [epoch 008/008] loss=0.4351 | val_bal=0.3262 | val_f1=0.2693
+[S1 8/24] DONE best_val_bal=0.3333 best_epoch=1 time=12360.6s
+
+[S1 9/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.4, 'lr': 0.0005, 'weight_decay': 0.0, 'optimizer': 'adamw', 'class_weight_mode': 'inverse', 'effective_beta': 0.99, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 2.0, 'grad_clip': 0.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.3058 | val_bal=0.3323 | val_f1=0.2723
+  [epoch 002/008] loss=0.3022 | val_bal=0.4306 | val_f1=0.2518
+  [epoch 003/008] loss=0.2946 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 004/008] loss=0.2906 | val_bal=0.3508 | val_f1=0.3150
+  [epoch 005/008] loss=0.2869 | val_bal=0.4205 | val_f1=0.2375
+  [epoch 006/008] loss=0.2798 | val_bal=0.3323 | val_f1=0.2723
+  [epoch 007/008] loss=0.2802 | val_bal=0.3394 | val_f1=0.0993
+  [epoch 008/008] loss=0.2739 | val_bal=0.4843 | val_f1=0.3236
+[S1 9/24] DONE best_val_bal=0.4843 best_epoch=8 time=12353.9s
+
+[S1 10/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.2, 'lr': 0.0005, 'weight_decay': 0.0, 'optimizer': 'adamw', 'class_weight_mode': 'inverse', 'effective_beta': 0.999, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 1.0, 'grad_clip': 2.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.7455 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.7116 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 003/008] loss=0.6636 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 004/008] loss=0.6761 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 005/008] loss=0.6901 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 006/008] loss=0.6542 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 007/008] loss=0.6524 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 008/008] loss=0.6527 | val_bal=0.3333 | val_f1=0.2728
+[S1 10/24] DONE best_val_bal=0.3333 best_epoch=1 time=12424.6s
+
+[S1 11/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.4, 'lr': 0.0005, 'weight_decay': 0.0, 'optimizer': 'adamw', 'class_weight_mode': 'inverse', 'effective_beta': 0.999, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 1.0, 'grad_clip': 0.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.4706 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.4598 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 003/008] loss=0.4538 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 004/008] loss=0.4433 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 005/008] loss=0.4426 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 006/008] loss=0.4310 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 007/008] loss=0.4237 | val_bal=0.5506 | val_f1=0.5142
+  [epoch 008/008] loss=0.4205 | val_bal=0.3509 | val_f1=0.1184
+[S1 11/24] DONE best_val_bal=0.5506 best_epoch=7 time=12389.0s
+
+[S1 12/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.2, 'lr': 0.0005, 'weight_decay': 0.0005, 'optimizer': 'adamw', 'class_weight_mode': 'balanced', 'effective_beta': 0.999, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 2.0, 'grad_clip': 0.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.3093 | val_bal=0.3293 | val_f1=0.2708
+  [epoch 002/008] loss=0.3033 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 003/008] loss=0.2991 | val_bal=0.3333 | val_f1=0.0928
+  [epoch 004/008] loss=0.2954 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 005/008] loss=0.2927 | val_bal=0.4316 | val_f1=0.2532
+  [epoch 006/008] loss=0.2874 | val_bal=0.3965 | val_f1=0.3721
+  [epoch 007/008] loss=0.2870 | val_bal=0.4868 | val_f1=0.2464
+  [epoch 008/008] loss=0.2833 | val_bal=0.5115 | val_f1=0.4729
+[S1 12/24] DONE best_val_bal=0.5115 best_epoch=8 time=12394.5s
+
+[S1 13/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.4, 'lr': 0.0005, 'weight_decay': 0.0, 'optimizer': 'adamw', 'class_weight_mode': 'inverse', 'effective_beta': 0.999, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 2.0, 'grad_clip': 0.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.3113 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 002/008] loss=0.3046 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 003/008] loss=0.2990 | val_bal=0.3333 | val_f1=0.0921
+  [epoch 004/008] loss=0.2931 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 005/008] loss=0.2941 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 006/008] loss=0.2873 | val_bal=0.5965 | val_f1=0.2809
+  [epoch 007/008] loss=0.2811 | val_bal=0.3725 | val_f1=0.1629
+  [epoch 008/008] loss=0.2757 | val_bal=0.4777 | val_f1=0.3359
+[S1 13/24] DONE best_val_bal=0.5965 best_epoch=6 time=12340.9s
+
+[S1 14/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.2, 'lr': 0.0005, 'weight_decay': 0.0005, 'optimizer': 'adamw', 'class_weight_mode': 'inverse', 'effective_beta': 0.99, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 2.0, 'grad_clip': 2.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.4690 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.4686 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 003/008] loss=0.4529 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 004/008] loss=0.4573 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 005/008] loss=0.4337 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 006/008] loss=0.4633 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 007/008] loss=0.4653 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 008/008] loss=0.4466 | val_bal=0.3333 | val_f1=0.2728
+[S1 14/24] DONE best_val_bal=0.3333 best_epoch=1 time=12401.3s
+
+[S1 15/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.2, 'lr': 0.0005, 'weight_decay': 0.0005, 'optimizer': 'adamw', 'class_weight_mode': 'balanced', 'effective_beta': 0.999, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 1.0, 'grad_clip': 0.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.4644 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.4618 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 003/008] loss=0.4537 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 004/008] loss=0.4520 | val_bal=0.3421 | val_f1=0.1028
+  [epoch 005/008] loss=0.4415 | val_bal=0.5407 | val_f1=0.2732
+  [epoch 006/008] loss=0.4417 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 007/008] loss=0.4331 | val_bal=0.3684 | val_f1=0.1471
+  [epoch 008/008] loss=0.4181 | val_bal=0.4664 | val_f1=0.3757
+[S1 15/24] DONE best_val_bal=0.5407 best_epoch=5 time=12382.9s
+
+[S1 16/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.2, 'lr': 0.0005, 'weight_decay': 0.0005, 'optimizer': 'adamw', 'class_weight_mode': 'balanced', 'effective_beta': 0.99, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 1.0, 'grad_clip': 2.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.6975 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.6616 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 003/008] loss=0.6799 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 004/008] loss=0.6196 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 005/008] loss=0.6496 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 006/008] loss=0.6331 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 007/008] loss=0.6525 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 008/008] loss=0.6585 | val_bal=0.3333 | val_f1=0.2728
+[S1 16/24] DONE best_val_bal=0.3333 best_epoch=1 time=12380.4s
+
+[S1 17/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.4, 'lr': 0.0005, 'weight_decay': 0.0, 'optimizer': 'adamw', 'class_weight_mode': 'balanced', 'effective_beta': 0.99, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 1.0, 'grad_clip': 0.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.4616 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 002/008] loss=0.4511 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 003/008] loss=0.4453 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 004/008] loss=0.4401 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 005/008] loss=0.4318 | val_bal=0.4430 | val_f1=0.2225
+  [epoch 006/008] loss=0.4280 | val_bal=0.3249 | val_f1=0.1089
+  [epoch 007/008] loss=0.4212 | val_bal=0.5526 | val_f1=0.2748
+  [epoch 008/008] loss=0.4117 | val_bal=0.4340 | val_f1=0.3934
+[S1 17/24] DONE best_val_bal=0.5526 best_epoch=7 time=12417.9s
+
+[S1 18/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.4, 'lr': 0.0005, 'weight_decay': 0.0, 'optimizer': 'adamw', 'class_weight_mode': 'inverse', 'effective_beta': 0.999, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 1.0, 'grad_clip': 2.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.7646 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.7551 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 003/008] loss=0.7285 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 004/008] loss=0.7508 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 005/008] loss=0.6726 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 006/008] loss=0.6875 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 007/008] loss=0.6832 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 008/008] loss=0.6891 | val_bal=0.3333 | val_f1=0.2728
+[S1 18/24] DONE best_val_bal=0.3333 best_epoch=1 time=12461.5s
+
+[S1 19/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.2, 'lr': 0.0005, 'weight_decay': 0.0005, 'optimizer': 'adamw', 'class_weight_mode': 'inverse', 'effective_beta': 0.99, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 1.0, 'grad_clip': 2.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.7697 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.7386 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 003/008] loss=0.7540 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 004/008] loss=0.7081 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 005/008] loss=0.6932 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 006/008] loss=0.6717 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 007/008] loss=0.6593 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 008/008] loss=0.6587 | val_bal=0.3333 | val_f1=0.2728
+[S1 19/24] DONE best_val_bal=0.3333 best_epoch=1 time=12396.0s
+
+[S1 20/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.2, 'lr': 0.0005, 'weight_decay': 0.0005, 'optimizer': 'adamw', 'class_weight_mode': 'balanced', 'effective_beta': 0.99, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 1.0, 'grad_clip': 0.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.4724 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 002/008] loss=0.4583 | val_bal=0.3688 | val_f1=0.1563
+  [epoch 003/008] loss=0.4556 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 004/008] loss=0.4505 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 005/008] loss=0.4474 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 006/008] loss=0.4417 | val_bal=0.4752 | val_f1=0.3117
+  [epoch 007/008] loss=0.4363 | val_bal=0.4118 | val_f1=0.2092
+  [epoch 008/008] loss=0.4287 | val_bal=0.4934 | val_f1=0.3758
+[S1 20/24] DONE best_val_bal=0.4934 best_epoch=8 time=12460.3s
+
+[S1 21/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.2, 'lr': 0.0005, 'weight_decay': 0.0, 'optimizer': 'adamw', 'class_weight_mode': 'inverse', 'effective_beta': 0.999, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 2.0, 'grad_clip': 2.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.4731 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.4599 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 003/008] loss=0.4393 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 004/008] loss=0.4302 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 005/008] loss=0.4291 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 006/008] loss=0.4278 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 007/008] loss=0.4428 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 008/008] loss=0.4294 | val_bal=0.3333 | val_f1=0.2728
+[S1 21/24] DONE best_val_bal=0.3333 best_epoch=1 time=12417.5s
+
+[S1 22/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.4, 'lr': 0.0005, 'weight_decay': 0.0005, 'optimizer': 'adamw', 'class_weight_mode': 'balanced', 'effective_beta': 0.999, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 2.0, 'grad_clip': 0.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.3137 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 002/008] loss=0.3007 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 003/008] loss=0.2973 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 004/008] loss=0.2930 | val_bal=0.4035 | val_f1=0.1876
+  [epoch 005/008] loss=0.2873 | val_bal=0.3313 | val_f1=0.1135
+  [epoch 006/008] loss=0.2866 | val_bal=0.5994 | val_f1=0.2821
+  [epoch 007/008] loss=0.2775 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 008/008] loss=0.2745 | val_bal=0.3779 | val_f1=0.1719
+[S1 22/24] DONE best_val_bal=0.5994 best_epoch=6 time=12565.2s
+
+[S1 23/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.4, 'lr': 0.0005, 'weight_decay': 0.0, 'optimizer': 'adamw', 'class_weight_mode': 'balanced', 'effective_beta': 0.99, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 2.0, 'grad_clip': 2.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.5247 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.4683 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 003/008] loss=0.5024 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 004/008] loss=0.4738 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 005/008] loss=0.4516 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 006/008] loss=0.4561 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 007/008] loss=0.4695 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 008/008] loss=0.4888 | val_bal=0.3333 | val_f1=0.2728
+[S1 23/24] DONE best_val_bal=0.3333 best_epoch=1 time=12525.6s
+
+[S1 24/24] START cfg={'epochs': 8, 'hidden_dim': 64, 'dropout': 0.4, 'lr': 0.0005, 'weight_decay': 0.0005, 'optimizer': 'adamw', 'class_weight_mode': 'balanced', 'effective_beta': 0.999, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 1.0, 'grad_clip': 0.0, 'edge_weight_mode': 'clip0_5'}
+  [epoch 001/008] loss=0.4687 | val_bal=0.3333 | val_f1=0.2728
+  [epoch 002/008] loss=0.4550 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 003/008] loss=0.4453 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 004/008] loss=0.4400 | val_bal=0.3364 | val_f1=0.0987
+  [epoch 005/008] loss=0.4326 | val_bal=0.3333 | val_f1=0.0856
+  [epoch 006/008] loss=0.4228 | val_bal=0.4519 | val_f1=0.2809
+  [epoch 007/008] loss=0.4150 | val_bal=0.4880 | val_f1=0.2466
+  [epoch 008/008] loss=0.4124 | val_bal=0.6029 | val_f1=0.3425
+[S1 24/24] DONE best_val_bal=0.6029 best_epoch=8 time=12496.2s
+
+[S2 1/8] START cfg={'epochs': 20, 'hidden_dim': 64, 'dropout': 0.4, 'lr': 0.0005, 'weight_decay': 0.0005, 'optimizer': 'adamw', 'class_weight_mode': 'balanced', 'effective_beta': 0.999, 'loss_name': 'focal', 'label_smoothing': 0.05, 'focal_gamma': 1.0, 'grad_clip': 0.0, 'edge_weight_mode': 'clip0_5'}

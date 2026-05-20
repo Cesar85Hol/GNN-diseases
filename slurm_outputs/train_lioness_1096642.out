@@ -1,0 +1,5 @@
+tot labels loaded: 2516
+tot files loaded: 2516
+[undersample] prima: n_min=380, n_maj=2136
+[undersample] dopo: {0: 380, 1: 2136}, tot=2516
+Running on device: cuda

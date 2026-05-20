@@ -1,0 +1,10 @@
+[load] GEX: data/processed/gex_matrix_total_hvg_pipeline_cc1_5.tsv
+tot labels loaded: 1262
+tot files loaded: 1262
+files with labels: 1262
+files kept for split='test': 252
+unique samples total: 252
+duplicates encountered: 0
+label counts from labels_json: Counter({1: 210, 0: 42})
+KEPT 741fb6d6-364f-47a0-a262-f18235c48fc4 y= 0 pred= 0 target= 0 p= 0.5048190951347351
+[integrated_gradients] START attr for sid=741fb6d6-364f-47a0-a262-f18235c48fc4 y=0 x.shape=(1, 4783)
