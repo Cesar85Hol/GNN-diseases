@@ -1,8 +1,0 @@
-INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
-INFO:    gocryptfs not found, will not be able to use gocryptfs
-INFO:    Converting SIF file to temporary sandbox...
-Traceback (most recent call last):
-  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/lioness_single_creation.py", line 194, in <module>
-    out_dir.mkdir(parents=True, exist_ok=True)
-AttributeError: 'str' object has no attribute 'mkdir'
-INFO:    Cleaning up image...

@@ -1,3 +1,0 @@
-[load] GEX: data/processed/exp_gex_filtered_forcepos_10k_CC15.tsv.gz
-[GNNExplainer] graphs used per class: [120, 120]
-Done. Outputs: /home/smilies/thesis/yrigoyen/gnn-diseases/explain_outputs_CrossCancer_hvg_15/fold5

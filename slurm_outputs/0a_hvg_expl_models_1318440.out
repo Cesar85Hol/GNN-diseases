@@ -1,9 +1,0 @@
-[load] GEX: data/processed/gex_matrix_total_hvg_pipeline_cc1_5.tsv
-tot labels loaded: 1262
-tot files loaded: 1262
-files with labels: 1262
-files kept for split='test': 252
-unique samples total: 252
-duplicates encountered: 0
-label counts from labels_json: Counter({1: 210, 0: 42})
-[GNNExplainer] graphs used per class: [40, 40]

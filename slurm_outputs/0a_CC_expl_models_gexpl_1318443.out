@@ -1,9 +1,0 @@
-[load] GEX: data/processed/gex_matrix_crossCancer_centrality.tsv
-tot labels loaded: 2314
-tot files loaded: 2314
-files with labels: 2314
-files kept for split='test': 463
-unique samples total: 463
-duplicates encountered: 0
-label counts from labels_json: Counter({1: 420, 0: 43})
-[GNNExplainer] graphs used per class: [40, 40]

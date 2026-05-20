@@ -1,6 +1,0 @@
-INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
-INFO:    gocryptfs not found, will not be able to use gocryptfs
-INFO:    Converting SIF file to temporary sandbox...
-Stage 1 grid:   0%|          | 0/24 [00:00<?, ?it/s]                                                    Stage 1 grid:   0%|          | 0/24 [00:00<?, ?it/s]INFO:    Cleaning up image...
-/var/spool/slurmd/job1164202/slurm_script: line 30: 3076466 Killed                  apptainer exec --nv gnn-container_gpu_2710.sif python3 -u src/run_train_quick_search.py --data_dir ${DATA_DIR} --labels_json ${LABELS_JSON} --expr_path /home/smilies/thesis/yrigoyen/gnn-diseases/data/processed/gex_matrix_total_fpkm-log2.tsv --out_dir hparam_gcn_quick-know-like --max_trials 24
-slurmstepd: error: Detected 1 oom-kill event(s) in StepId=1164202.batch. Some of your processes may have been killed by the cgroup out-of-memory handler.

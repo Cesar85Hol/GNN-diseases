@@ -1,15 +1,0 @@
-INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
-INFO:    gocryptfs not found, will not be able to use gocryptfs
-INFO:    Converting SIF file to temporary sandbox...
-/usr/local/lib/python3.10/dist-packages/numpy/lib/function_base.py:2897: RuntimeWarning: invalid value encountered in divide
-  c /= stddev[:, None]
-/usr/local/lib/python3.10/dist-packages/numpy/lib/function_base.py:2898: RuntimeWarning: invalid value encountered in divide
-  c /= stddev[None, :]
-Creating Lioness parquet files:   0%|          | 0/2516 [00:00<?, ?it/s]Creating Lioness parquet files:   0%|          | 0/2516 [00:00<?, ?it/s]
-Traceback (most recent call last):
-  File "/home/smilies/thesis/yrigoyen/gnn-diseases/src/lioness_single_creation.py", line 200, in <module>
-    weights = np.load(np_file)
-  File "/usr/local/lib/python3.10/dist-packages/numpy/lib/npyio.py", line 427, in load
-    fid = stack.enter_context(open(os_fspath(file), "rb"))
-FileNotFoundError: [Errno 2] No such file or directory: '/home/smilies/thesis/yrigoyen/gnn-diseases/src/data/processed/lioness_per_sample_parquet/lioness.3f3a4e6b-a372-4e92-b38c-cf2283a4ed8d.0.npy'
-INFO:    Cleaning up image...

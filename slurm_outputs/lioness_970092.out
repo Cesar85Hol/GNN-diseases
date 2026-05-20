@@ -1,7 +1,0 @@
-Colonne uniche in expr_matrix: 2516
-Righe uniche in sample_sheet: 2517
-Filtered expression matrix shape: (59427, 2516)
-Expression matrix shape: (2516, 59427)
-Sample type shape: (2516,)
-dimensions of gexpress after removing rows with all 0s: (57235, 2516)
-tot genes in expression df: 57235
